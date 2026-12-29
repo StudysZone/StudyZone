@@ -1,20 +1,37 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>StudyZone - Learn Without Limits</title>
-
     <meta name="google-site-verification" content="mQylL7Y2TP3busJseXEcVi7mdcZSi3mfLhuKWl_Zg9E" />
-
     <link rel="stylesheet" href="style.css">
-
-</head>
-
     <style>
+        .announcement-bar {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 10px 16px;
+            text-align: center;
+            color: #ffffff;
+            background: linear-gradient(90deg, #6428d9 0%, #9138e8 52%, #6428d9 100%);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+            line-height: 1.5;
+        }
+        .announcement-bar .announcement-label {
+            display: inline-block;
+            margin-right: 9px;
+            padding: 2px 8px;
+            border-radius: 999px;
+            color: #5b21b6;
+            background: #ffffff;
+            font-size: 10px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            vertical-align: 1px;
+        }
         .support-notice {
             width: 100%;
             box-sizing: border-box;
@@ -62,7 +79,6 @@
             border-radius: 9px;
         }
         .telegram-link:hover { filter: brightness(1.12); }
-
         .telegram-float {
             position: fixed;
             right: 24px;
@@ -91,19 +107,19 @@
             outline: 3px solid #ffffff;
             outline-offset: 4px;
         }
-        @media (max-width: 600px) {
-            .telegram-float {
-                right: 16px;
-                bottom: 16px;
-                width: 54px;
-                height: 54px;
-            }
-        }
         .course-card .coming-soon {
             cursor: not-allowed;
             opacity: 0.8;
         }
         @media (max-width: 600px) {
+            .announcement-bar {
+                padding: 9px 12px;
+                font-size: 12px;
+            }
+            .announcement-bar .announcement-label {
+                margin-right: 5px;
+                font-size: 9px;
+            }
             .support-notice-inner {
                 width: min(92%, 440px);
                 flex-direction: column;
@@ -112,21 +128,23 @@
                 padding: 16px 0 18px;
             }
             .support-copy p { font-size: 14px; }
+            .telegram-float {
+                right: 16px;
+                bottom: 16px;
+                width: 54px;
+                height: 54px;
+            }
         }
     </style>
-
-    <style>
-        .course-card .coming-soon {
-            cursor: not-allowed;
-            opacity: 0.8;
-        }
-    </style>
-
 </head>
 <body>
 
+    <div class="announcement-bar" role="status" aria-live="polite">
+        <span class="announcement-label">NEW UPDATE</span>
+        New quizzes have been added for Sociology!
+    </div>
 
-<header>
+    <header>
         <h2>StudyZone<span>.</span></h2>
         <nav>
             <a href="#">Home</a>
@@ -146,77 +164,65 @@
         </div>
     </section>
 
-<section class="courses" id="courses">
-
-    <div class="section-title">
-        <span>OUR PROGRAMS</span>
-        <h2>Explore Our Courses</h2>
-        <p>Choose your learning path and start your journey.</p>
-    </div>
-
-    <div class="course-container">
-
-        <div class="course-card">
-    <div class="course-icon">🎓</div>
-    <h3>CUET UG</h3>
-    <p>University entrance exam preparation.</p>
-    <a href="cuet.html">Explore →</a>
-</div>
-
-        <div class="course-card">
-            <div class="course-icon">📘</div>
-            <h3>Class 9th</h3>
-            <p>Build your strong foundation.</p>
-            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+    <section class="courses" id="courses">
+        <div class="section-title">
+            <span>OUR PROGRAMS</span>
+            <h2>Explore Our Courses</h2>
+            <p>Choose your learning path and start your journey.</p>
         </div>
 
-        <div class="course-card">
-            <div class="course-icon">🎓</div>
-            <h3>Class 10th</h3>
-            <p>Prepare for board examinations.</p>
-            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+        <div class="course-container">
+            <div class="course-card">
+                <div class="course-icon">🎓</div>
+                <h3>CUET UG</h3>
+                <p>University entrance exam preparation.</p>
+                <a href="cuet.html">Explore →</a>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">📘</div>
+                <h3>Class 9th</h3>
+                <p>Build your strong foundation.</p>
+                <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+            </div>
+            <div class="course-card">
+                <div class="course-icon">🎓</div>
+                <h3>Class 10th</h3>
+                <p>Prepare for board examinations.</p>
+                <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+            </div>
+            <div class="course-card">
+                <div class="course-icon">📚</div>
+                <h3>Class 11th</h3>
+                <p>Discover advanced learning.</p>
+                <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+            </div>
+            <div class="course-card">
+                <div class="course-icon">🚀</div>
+                <h3>Class 12th</h3>
+                <p>Get ready for your future.</p>
+                <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+            </div>
+            <div class="course-card">
+                <div class="course-icon">⚡</div>
+                <h3>JEE Main</h3>
+                <p>Engineering entrance preparation.</p>
+                <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+            </div>
+            <div class="course-card">
+                <div class="course-icon">🧬</div>
+                <h3>NEET</h3>
+                <p>Medical entrance preparation.</p>
+                <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+            </div>
+            <div class="course-card">
+                <div class="course-icon">⚖️</div>
+                <h3>CLAT</h3>
+                <p>Law entrance preparation.</p>
+                <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+            </div>
         </div>
-
-        <div class="course-card">
-            <div class="course-icon">📚</div>
-            <h3>Class 11th</h3>
-            <p>Discover advanced learning.</p>
-            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
-        </div>
-
-        <div class="course-card">
-            <div class="course-icon">🚀</div>
-            <h3>Class 12th</h3>
-            <p>Get ready for your future.</p>
-            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
-        </div>
-
-        <div class="course-card">
-            <div class="course-icon">⚡</div>
-            <h3>JEE Main</h3>
-            <p>Engineering entrance preparation.</p>
-            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
-        </div>
-
-        <div class="course-card">
-            <div class="course-icon">🧬</div>
-            <h3>NEET</h3>
-            <p>Medical entrance preparation.</p>
-            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
-        </div>
-
-        <div class="course-card">
-            <div class="course-icon">⚖️</div>
-            <h3>CLAT</h3>
-            <p>Law entrance preparation.</p>
-            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
-        </div>
-
-
-
-
-    </div>
-</section>
+    </section>
 
     <section class="support-notice" aria-label="StudyZone support notice">
         <div class="support-notice-inner">
