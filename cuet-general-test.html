@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CUET General Aptitude Test | StudyZone</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#080d20;color:#f8fafc}
+    .page{max-width:1180px;margin:auto;padding:42px 26px 64px}
+    .back{display:inline-block;color:#c084fc;text-decoration:none;margin:0 0 24px;font-weight:600}
+    .back:hover{color:#fff}
+    .hero{text-align:center;max-width:850px;margin:0 auto 38px}
+    .eyebrow{color:#c084fc;font-size:13px;font-weight:700;letter-spacing:1.5px}
+    .hero h1{font-size:clamp(30px,4vw,44px);margin:10px 0}
+    .hero h1 span{color:#b45cff}
+    .hero p{color:#b8bfd3;line-height:1.7;margin:0}
+    .section-heading{text-align:center;margin:0 0 10px;font-size:clamp(24px,3vw,32px)}
+    .section-intro{text-align:center;color:#b8bfd3;line-height:1.7;max-width:760px;margin:0 auto 30px}
+    .topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+    .topic-card{display:flex;flex-direction:column;min-height:300px;padding:26px;background:linear-gradient(145deg,#192447,#11172d);border:1px solid #49316f;border-radius:20px;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+    .topic-card:hover{transform:translateY(-5px);border-color:#a855f7;box-shadow:0 14px 34px rgba(94,40,150,.2)}
+    .topic-icon{font-size:34px;margin-bottom:12px}
+    .topic-number{color:#c084fc;font-size:12px;font-weight:800;letter-spacing:1px}
+    .topic-card h3{font-size:22px;line-height:1.35;margin:8px 0 10px}
+    .topic-card p{color:#cbd5e1;line-height:1.7;margin:0 0 18px;font-size:15px}
+    .topic-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:auto}
+    .topic-action{display:flex;justify-content:center;align-items:center;gap:7px;text-align:center;padding:12px 10px;border:1px solid #8050bd;border-radius:10px;color:#e9d5ff;text-decoration:none;font-weight:700;font-size:14px;background:rgba(126,65,180,.10);transition:background .2s ease,border-color .2s ease}
+    .topic-action:hover{background:rgba(168,85,247,.22);border-color:#c084fc;color:#fff}
+    .syllabus-note{margin:28px 0 0;padding:17px 19px;background:#151b36;border:1px solid #34305b;border-left:4px solid #a855f7;border-radius:12px;color:#d6d9e8;line-height:1.7}
+    .syllabus-link{display:inline-block;color:#c084fc;margin-top:14px;text-decoration:none}
+    .syllabus-link:hover{text-decoration:underline}
+    @media(max-width:720px){.page{padding:28px 16px 48px}.topic-grid{grid-template-columns:1fr}.topic-card{min-height:unset;padding:22px}}
+    @media(max-width:390px){.topic-actions{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <h2>StudyZone<span>.</span></h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cuet.html">CUET UG</a>
+      <a href="cuet-domain-subjects.html">Domain Subjects</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <a class="back" href="cuet.html">← Back to CUET Dashboard</a>
+
+    <section class="hero">
+      <div class="eyebrow">CUET UG • GENERAL TEST • CODE 501</div>
+      <h1>General <span>Aptitude Test</span></h1>
+      <p>Choose one of the five syllabus areas below. Every topic has its own MCQ Practice and Mock Test sections.</p>
+    </section>
+
+    <h2 class="section-heading">Explore General Test Topics</h2>
+    <p class="section-intro">Select a topic to practise it separately. Each card provides both topic-wise MCQs and mock tests.</p>
+
+    <div class="topic-grid">
+      <article class="topic-card">
+        <div class="topic-icon" aria-hidden="true">🌍</div>
+        <div class="topic-number">TOPIC 01</div>
+        <h3>General Knowledge &amp; Current Affairs</h3>
+        <p>Important facts, people, places, institutions, national events and international developments.</p>
+        <div class="topic-actions">
+          <a class="topic-action" href="cuet-general-resource.html?topic=gk-current-affairs&amp;type=mcq">🎯 MCQ Practice</a>
+          <a class="topic-action" href="cuet-general-resource.html?topic=gk-current-affairs&amp;type=mock">📝 Mock Tests</a>
+        </div>
+      </article>
+
+      <article class="topic-card">
+        <div class="topic-icon" aria-hidden="true">🧠</div>
+        <div class="topic-number">TOPIC 02</div>
+        <h3>General Mental Ability &amp; Numerical Ability</h3>
+        <p>Patterns, relationships, classification, arithmetic calculations and numerical problem-solving.</p>
+        <div class="topic-actions">
+          <a class="topic-action" href="cuet-general-resource.html?topic=mental-numerical&amp;type=mcq">🎯 MCQ Practice</a>
+          <a class="topic-action" href="cuet-general-resource.html?topic=mental-numerical&amp;type=mock">📝 Mock Tests</a>
+        </div>
+      </article>
+
+      <article class="topic-card">
+        <div class="topic-icon" aria-hidden="true">📐</div>
+        <div class="topic-number">TOPIC 03</div>
+        <h3>Reasoning – Basic Mathematical Concepts</h3>
+        <p>Quantitative arithmetic, algebra, geometry, mensuration and statistics as included in the NTA syllabus.</p>
+        <div class="topic-actions">
+          <a class="topic-action" href="cuet-general-resource.html?topic=mathematical-reasoning&amp;type=mcq">🎯 MCQ Practice</a>
+          <a class="topic-action" href="cuet-general-resource.html?topic=mathematical-reasoning&amp;type=mock">📝 Mock Tests</a>
+        </div>
+      </article>
+
+      <article class="topic-card">
+        <div class="topic-icon" aria-hidden="true">🔎</div>
+        <div class="topic-number">TOPIC 04</div>
+        <h3>Logical and Analytical Reasoning</h3>
+        <p>Logical deductions, analytical thinking, identifying relationships and solving reasoning problems.</p>
+        <div class="topic-actions">
+          <a class="topic-action" href="cuet-general-resource.html?topic=logical-analytical&amp;type=mcq">🎯 MCQ Practice</a>
+          <a class="topic-action" href="cuet-general-resource.html?topic=logical-analytical&amp;type=mock">📝 Mock Tests</a>
+        </div>
+      </article>
+
+      <article class="topic-card">
+        <div class="topic-icon" aria-hidden="true">🌱</div>
+        <div class="topic-number">TOPIC 05</div>
+        <h3>General Science and Environment Literacy</h3>
+        <p>General science awareness and understanding of environmental topics and everyday applications.</p>
+        <div class="topic-actions">
+          <a class="topic-action" href="cuet-general-resource.html?topic=science-environment&amp;type=mcq">🎯 MCQ Practice</a>
+          <a class="topic-action" href="cuet-general-resource.html?topic=science-environment&amp;type=mock">📝 Mock Tests</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="syllabus-note">
+      <strong>2027 syllabus note:</strong> This topic structure follows the latest published CUET UG 2026 General Test syllabus (Code 501). It is provisional for CUET UG 2027 until NTA publishes the 2027 syllabus.
+    </div>
+    <a class="syllabus-link" href="https://cuet.nta.nic.in/" target="_blank" rel="noopener">Visit official NTA CUET website ↗</a>
+  </main>
+
+  <footer><p>© 2027 StudyZone. Learn Without Limits.</p></footer>
+</body>
+</html>

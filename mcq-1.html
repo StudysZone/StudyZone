@@ -1,0 +1,750 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MCQ Practice | Real Numbers | StudyZone 2027</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .mcq-container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 45px 22px;
+        }
+
+        .mcq-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .mcq-header h1 {
+            font-size: clamp(28px, 4vw, 42px);
+            margin: 15px 0;
+        }
+
+        .mcq-header h1 span {
+            color: #b45cff;
+        }
+
+        .mcq-header p {
+            color: #b8bfd3;
+            line-height: 1.7;
+        }
+
+        .back-link {
+            display: inline-block;
+            text-decoration: none;
+            color: #c084fc;
+            margin-bottom: 25px;
+        }
+
+        .quiz-info {
+            background: #192447;
+            border: 1px solid #49316f;
+            border-radius: 15px;
+            padding: 22px;
+            margin-bottom: 30px;
+        }
+
+        .progress-info {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 13px;
+            color: #cbd5e1;
+            font-size: 14px;
+        }
+
+        .progress-track {
+            height: 10px;
+            width: 100%;
+            background: #080d20;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #6545ff, #b34dff);
+            border-radius: 20px;
+            transition: width 0.3s ease;
+        }
+
+        .mcq-card {
+            background: linear-gradient(145deg, #192447, #11172d);
+            border: 1px solid #49316f;
+            border-radius: 17px;
+            padding: 25px;
+            margin-bottom: 22px;
+            transition: 0.3s ease;
+        }
+
+        .mcq-card:hover {
+            border-color: #a855f7;
+        }
+
+        .mcq-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .mcq-number {
+            color: #c084fc;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        .mcq-label {
+            background: #302052;
+            color: #d8b4fe;
+            padding: 7px 13px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .mcq-question {
+            font-size: 19px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .options-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 13px;
+        }
+
+        .option-btn {
+            background: #0d1530;
+            color: white;
+            border: 1px solid #49316f;
+            border-radius: 11px;
+            padding: 15px;
+            text-align: left;
+            font-size: 15px;
+            font-family: Arial, sans-serif;
+            cursor: pointer;
+            transition: 0.2s ease;
+        }
+
+        .option-btn:hover:not(:disabled) {
+            border-color: #b45cff;
+            background: #24204b;
+        }
+
+        .option-btn:disabled {
+            cursor: default;
+            opacity: 1;
+        }
+
+        .option-btn.correct {
+            background: #123d32;
+            border-color: #22c55e;
+            color: #bbf7d0;
+        }
+
+        .option-btn.wrong {
+            background: #451e2a;
+            border-color: #ef4444;
+            color: #fecaca;
+        }
+
+        .feedback {
+            display: none;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 18px;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .correct-feedback {
+            display: block;
+            background: #123d32;
+            color: #bbf7d0;
+            border: 1px solid #22c55e;
+        }
+
+        .wrong-feedback {
+            display: block;
+            background: #451e2a;
+            color: #fecaca;
+            border: 1px solid #ef4444;
+        }
+
+        .result-box {
+            display: none;
+            background: linear-gradient(145deg, #24194a, #11172d);
+            border: 1px solid #a855f7;
+            border-radius: 20px;
+            padding: 35px 20px;
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .result-box h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #c084fc;
+        }
+
+        .score-number {
+            font-size: 48px;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .result-box p {
+            color: #cbd5e1;
+            line-height: 1.7;
+        }
+
+        .retake-btn {
+            background: linear-gradient(45deg, #6545ff, #b34dff);
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-top: 22px;
+        }
+
+        .retake-btn:hover {
+            transform: scale(1.05);
+        }
+
+        @media(max-width: 650px) {
+            .mcq-container {
+                padding: 30px 15px;
+            }
+
+            .options-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .mcq-card {
+                padding: 19px;
+            }
+
+            .mcq-question {
+                font-size: 17px;
+            }
+
+            .score-number {
+                font-size: 38px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>StudyZone<span>.</span></h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="class10.html">Class 10</a>
+        <a href="mathematics.html">Mathematics</a>
+    </nav>
+</header>
+
+<main class="mcq-container">
+
+    <a href="chapter-1.html" class="back-link">
+        ← Back to Chapter 1
+    </a>
+
+    <div class="mcq-header">
+        <p>CBSE CLASS 10 | MATHEMATICS | 2027</p>
+
+        <h1>MCQ <span>Practice</span></h1>
+
+        <p>Chapter 1 – Real Numbers</p>
+        <p>Test your knowledge with 25 interactive questions.</p>
+    </div>
+
+    <div class="quiz-info">
+        <div class="progress-info">
+            <span id="answeredCount">Answered: 0 / 25</span>
+            <span id="percentage">0% Completed</span>
+        </div>
+
+        <div class="progress-track">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+    </div>
+
+    <div id="quizContainer"></div>
+
+    <div class="result-box" id="resultBox">
+        <h2>Test Completed!</h2>
+
+        <p>Your Final Score</p>
+
+        <div class="score-number" id="scoreNumber">0 / 25</div>
+
+        <p id="resultMessage"></p>
+        <p id="percentageResult"></p>
+
+        <button class="retake-btn" id="retakeBtn">
+            ↻ Retake Test
+        </button>
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2027 StudyZone. Learn Without Limits.</p>
+</footer>
+
+<script>
+
+const questions = [
+
+{
+    question: "Which of the following is a prime number?",
+    options: ["21", "29", "33", "39"],
+    answer: 1,
+    explanation: "29 has exactly two positive factors: 1 and 29."
+},
+
+{
+    question: "What is the prime factorisation of 60?",
+    options: [
+        "2² × 3 × 5",
+        "2 × 3² × 5",
+        "2² × 3²",
+        "2 × 5²"
+    ],
+    answer: 0,
+    explanation: "60 = 2 × 2 × 3 × 5 = 2² × 3 × 5."
+},
+
+{
+    question: "What does the Fundamental Theorem of Arithmetic state?",
+    options: [
+        "Every number is prime",
+        "Every composite number has a unique prime factorisation apart from order",
+        "Every number is even",
+        "Every prime number is composite"
+    ],
+    answer: 1,
+    explanation: "Every composite number has a unique prime factorisation apart from the order of its prime factors."
+},
+
+{
+    question: "Which is the prime factorisation of 84?",
+    options: [
+        "2 × 3 × 7",
+        "2² × 3 × 7",
+        "2² × 3² × 7",
+        "2 × 3² × 7"
+    ],
+    answer: 1,
+    explanation: "84 = 2 × 2 × 3 × 7 = 2² × 3 × 7."
+},
+
+{
+    question: "What is the prime factorisation of 360?",
+    options: [
+        "2³ × 3² × 5",
+        "2² × 3³ × 5",
+        "2³ × 3 × 5²",
+        "2² × 3² × 5"
+    ],
+    answer: 0,
+    explanation: "360 = 8 × 45 = 2³ × 3² × 5."
+},
+
+{
+    question: "What is the prime factorisation of 756?",
+    options: [
+        "2 × 3² × 7",
+        "2² × 3³ × 7",
+        "2³ × 3² × 7",
+        "2² × 3 × 7²"
+    ],
+    answer: 1,
+    explanation: "756 = 2² × 3³ × 7."
+},
+
+{
+    question: "In 2³ × 3² × 5, what is the exponent of 3?",
+    options: ["1", "2", "3", "5"],
+    answer: 1,
+    explanation: "The exponent of 3 is 2."
+},
+
+{
+    question: "A composite number has:",
+    options: [
+        "Exactly one factor",
+        "Exactly two factors",
+        "More than two positive factors",
+        "No factors"
+    ],
+    answer: 2,
+    explanation: "A composite number has more than two positive factors."
+},
+
+{
+    question: "In the prime factorisation of a perfect square, the exponents are:",
+    options: [
+        "All odd",
+        "All even",
+        "Always zero",
+        "Always one"
+    ],
+    answer: 1,
+    explanation: "Every prime factor must have an even exponent in a perfect square."
+},
+
+{
+    question: "What is the smallest number by which 72 must be multiplied to make it a perfect square?",
+    options: ["2", "3", "5", "6"],
+    answer: 0,
+    explanation: "72 = 2³ × 3². Multiplying by 2 gives 2⁴ × 3² = 144 = 12²."
+},
+
+{
+    question: "What is the smallest number by which 180 must be divided to make it a perfect square?",
+    options: ["2", "3", "5", "10"],
+    answer: 2,
+    explanation: "180 = 2² × 3² × 5. Dividing by 5 gives 36 = 6²."
+},
+
+{
+    question: "What is the HCF of 12 and 18?",
+    options: ["3", "6", "9", "36"],
+    answer: 1,
+    explanation: "The greatest common factor of 12 and 18 is 6."
+},
+
+{
+    question: "What is the LCM of 12 and 18?",
+    options: ["6", "18", "24", "36"],
+    answer: 3,
+    explanation: "12 = 2² × 3 and 18 = 2 × 3². LCM = 2² × 3² = 36."
+},
+
+{
+    question: "For two positive integers a and b, which relation is correct?",
+    options: [
+        "HCF + LCM = a + b",
+        "HCF × LCM = a × b",
+        "HCF − LCM = a × b",
+        "HCF = LCM always"
+    ],
+    answer: 1,
+    explanation: "HCF(a,b) × LCM(a,b) = a × b."
+},
+
+{
+    question: "Can 6ⁿ, where n is a natural number, end with the digit 0?",
+    options: [
+        "Yes, always",
+        "Yes, when n is even",
+        "No",
+        "Only when n is 5"
+    ],
+    answer: 2,
+    explanation: "6ⁿ = 2ⁿ × 3ⁿ. It has no factor 5, so it cannot be divisible by 10."
+},
+
+{
+    question: "Which of the following is an irrational number?",
+    options: ["1/2", "0.25", "√2", "4"],
+    answer: 2,
+    explanation: "√2 cannot be expressed as p/q for integers p and q with q ≠ 0."
+},
+
+{
+    question: "Which of the following is a rational number?",
+    options: ["√3", "π", "√7", "3/5"],
+    answer: 3,
+    explanation: "3/5 is of the form p/q, where p and q are integers and q is non-zero."
+},
+
+{
+    question: "The sum of a rational number and an irrational number is:",
+    options: [
+        "Always rational",
+        "Always irrational",
+        "Always an integer",
+        "Always zero"
+    ],
+    answer: 1,
+    explanation: "The sum of a rational number and an irrational number is irrational."
+},
+
+{
+    question: "The product of a non-zero rational number and an irrational number is:",
+    options: [
+        "Always rational",
+        "Always irrational",
+        "Always an integer",
+        "Always natural"
+    ],
+    answer: 1,
+    explanation: "Multiplication of an irrational number by a non-zero rational number gives an irrational number."
+},
+
+{
+    question: "What is the simplified form of √18?",
+    options: ["2√3", "3√2", "6√2", "9√2"],
+    answer: 1,
+    explanation: "√18 = √(9 × 2) = 3√2."
+},
+
+{
+    question: "Which method is commonly used to prove that √2 is irrational?",
+    options: [
+        "Mathematical induction",
+        "Proof by contradiction",
+        "Only graphical method",
+        "Factorial method"
+    ],
+    answer: 1,
+    explanation: "Assume √2 is rational and show that this leads to a contradiction."
+},
+
+{
+    question: "A rational number can be written in the form:",
+    options: [
+        "p/q, where q ≠ 0",
+        "p/0",
+        "√p only",
+        "π/q only"
+    ],
+    answer: 0,
+    explanation: "A rational number is expressible as p/q, where p and q are integers and q ≠ 0."
+},
+
+{
+    question: "Which of the following is irrational?",
+    options: ["√11", "9/11", "0.5", "12"],
+    answer: 0,
+    explanation: "√11 is irrational because 11 is not a perfect square."
+},
+
+{
+    question: "The number 1 is:",
+    options: [
+        "Prime",
+        "Composite",
+        "Neither prime nor composite",
+        "An irrational number"
+    ],
+    answer: 2,
+    explanation: "1 has exactly one positive factor, so it is neither prime nor composite."
+},
+
+{
+    question: "Which of the following numbers is irrational?",
+    options: [
+        "3 + 2√5",
+        "3 + 2",
+        "5/2",
+        "√25"
+    ],
+    answer: 0,
+    explanation: "If 3 + 2√5 were rational, then √5 would also be rational. This contradicts the irrationality of √5."
+}
+
+];
+
+const quizContainer = document.getElementById("quizContainer");
+const resultBox = document.getElementById("resultBox");
+const progressBar = document.getElementById("progressBar");
+
+let score = 0;
+let answered = 0;
+
+function renderQuiz() {
+
+    quizContainer.innerHTML = "";
+    resultBox.style.display = "none";
+
+    questions.forEach((q, index) => {
+
+        const card = document.createElement("section");
+        card.className = "mcq-card";
+
+        const top = document.createElement("div");
+        top.className = "mcq-top";
+
+        const number = document.createElement("span");
+        number.className = "mcq-number";
+        number.textContent = "Question " + (index + 1);
+
+        const label = document.createElement("span");
+        label.className = "mcq-label";
+        label.textContent = "1 Mark";
+
+        top.appendChild(number);
+        top.appendChild(label);
+
+        const question = document.createElement("h3");
+        question.className = "mcq-question";
+        question.textContent = q.question;
+
+        const optionsGrid = document.createElement("div");
+        optionsGrid.className = "options-grid";
+
+        const feedback = document.createElement("div");
+        feedback.className = "feedback";
+
+        q.options.forEach((option, optionIndex) => {
+
+            const button = document.createElement("button");
+            button.type = "button";
+            button.className = "option-btn";
+
+            button.textContent =
+                String.fromCharCode(65 + optionIndex) + ". " + option;
+
+            button.addEventListener("click", () => {
+
+                if (button.disabled) return;
+
+                const allButtons = optionsGrid.querySelectorAll("button");
+
+                allButtons.forEach((btn, i) => {
+
+                    btn.disabled = true;
+
+                    if (i === q.answer) {
+                        btn.classList.add("correct");
+                    }
+
+                });
+
+                if (optionIndex === q.answer) {
+
+                    score++;
+
+                    feedback.textContent =
+                        "✓ Correct Answer! " + q.explanation;
+
+                    feedback.classList.add("correct-feedback");
+
+                } else {
+
+                    button.classList.add("wrong");
+
+                    feedback.textContent =
+                        "✗ Incorrect. Correct answer: " +
+                        q.options[q.answer] + ". " + q.explanation;
+
+                    feedback.classList.add("wrong-feedback");
+
+                }
+
+                answered++;
+                updateProgress();
+
+                if (answered === questions.length) {
+                    showResult();
+                }
+
+            });
+
+            optionsGrid.appendChild(button);
+
+        });
+
+        card.appendChild(top);
+        card.appendChild(question);
+        card.appendChild(optionsGrid);
+        card.appendChild(feedback);
+
+        quizContainer.appendChild(card);
+
+    });
+
+}
+
+function updateProgress() {
+
+    const percentage = Math.round(
+        (answered / questions.length) * 100
+    );
+
+    document.getElementById("answeredCount").textContent =
+        "Answered: " + answered + " / " + questions.length;
+
+    document.getElementById("percentage").textContent =
+        percentage + "% Completed";
+
+    progressBar.style.width = percentage + "%";
+
+}
+
+function showResult() {
+
+    const percentage = Math.round(
+        (score / questions.length) * 100
+    );
+
+    document.getElementById("scoreNumber").textContent =
+        score + " / " + questions.length;
+
+    document.getElementById("percentageResult").textContent =
+        "Your Percentage: " + percentage + "%";
+
+    let message;
+
+    if (score >= 22) {
+        message = "Excellent! You have a strong understanding of this chapter.";
+    } else if (score >= 17) {
+        message = "Very Good! Keep practising to improve further.";
+    } else if (score >= 12) {
+        message = "Good effort! Revise your notes and try again.";
+    } else {
+        message = "Keep learning! Review the chapter notes and retake the test.";
+    }
+
+    document.getElementById("resultMessage").textContent = message;
+
+    resultBox.style.display = "block";
+
+    resultBox.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+}
+
+document.getElementById("retakeBtn").addEventListener("click", () => {
+
+    score = 0;
+    answered = 0;
+
+    updateProgress();
+    renderQuiz();
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+});
+
+renderQuiz();
+updateProgress();
+
+</script>
+
+</body>
+</html>

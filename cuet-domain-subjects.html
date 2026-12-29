@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>CUET Domain Subjects | StudyZone</title><link rel="stylesheet" href="style.css"><style>
+.page{max-width:1200px;margin:auto;padding:48px 28px}.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 34px;
+    text-align: center;
+    gap: 8px;
+}
+
+.hero p {
+    display: block;
+    width: 100%;
+    margin: 0;
+    color: #b8bfd3;
+    line-height: 1.7;
+    text-align: center;
+}
+
+.hero h1 {
+    display: block;
+    width: 100%;
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.2;
+    margin: 8px 0;
+    text-align: center;
+}
+
+.hero h1 span {
+    color: #b45cff;
+}.hero h1{font-size:clamp(28px,4vw,42px);margin:12px 0}.hero h1 span{color:#b45cff}.hero p,.sub{color:#b8bfd3;line-height:1.7}.back{display:inline-block;color:#c084fc;text-decoration:none;margin-bottom:24px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{display:block;color:#fff;text-decoration:none;background:linear-gradient(145deg,#192447,#11172d);border:1px solid #49316f;border-radius:16px;padding:22px;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#a855f7;box-shadow:0 10px 25px #7028a744}.code{color:#c084fc;font-size:13px;font-weight:bold}.card h3{margin:9px 0;font-size:18px}.card p{color:#b8bfd3;font-size:13px}.card span{display:inline-block;margin-top:14px;color:#c084fc;font-size:14px}.notice{margin-top:25px;padding:18px;background:#151b36;border-left:4px solid #a855f7;border-radius:10px;color:#d6d9e8;line-height:1.7}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.page{padding:30px 16px}.grid{grid-template-columns:1fr}}
+/* Domain page background fix */
+html,
+body {
+    background:
+        radial-gradient(
+            ellipse at 50% 35%,
+            rgba(115, 35, 190, 0.28) 0%,
+            rgba(75, 25, 140, 0.16) 35%,
+            transparent 70%
+        ),
+        #080d20 !important;
+}
+
+/* Remove rectangular hero background */
+.hero {
+    background: transparent !important;
+}
+</style></head><body><header><h2>StudyZone<span>.</span></h2><nav><a href="index.html">Home</a><a href="cuet.html">CUET UG</a><a href="cuet-languages.html">Languages</a></nav></header>
+<main class="page"><a class="back" href="cuet.html">← Back to CUET Dashboard</a><div class="hero"><p>CUET UG • DOMAIN PAPERS</p><h1>Choose a <span>Domain Subject</span></h1><p>Open a subject page for its syllabus reference and StudyZone learning sections.</p></div><div class="grid" id="subjectGrid"></div><div class="notice"><strong>2026 syllabus note:</strong> This subject directory is based on the CUET UG 2026 syllabus. Check the official NTA information bulletin and your target university's programme requirements for applicable subject requirements.</div></main><footer><p>© 2026 StudyZone. Learn Without Limits.</p></footer>
+<script>
+const subjects=[['302','Agriculture'],['306','Chemistry'],['313','Geography'],['314','History'],['319','Mathematics'],['322','Physics'],['323','Political Science'],['326','Sociology']];
+const grid=document.getElementById('subjectGrid');subjects.forEach(([code,name])=>{const a=document.createElement('a');a.className='card';a.href=`cuet-subject.html?code=${encodeURIComponent(code)}`;a.innerHTML=`<div class="code">SUBJECT CODE ${code}</div><h3>${name}</h3><p>Domain Subject</p><span>Open Subject Page →</span>`;grid.appendChild(a);});
+</script></body></html>

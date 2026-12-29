@@ -1,0 +1,240 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyZone - Learn Without Limits</title>
+
+    <meta name="google-site-verification" content="mQylL7Y2TP3busJseXEcVi7mdcZSi3mfLhuKWl_Zg9E" />
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+    <style>
+        .support-notice {
+            width: 100%;
+            box-sizing: border-box;
+            color: #ffffff;
+            background: linear-gradient(105deg, #171d3b 0%, #25164d 58%, #34145d 100%);
+            border-bottom: 1px solid rgba(180, 92, 255, 0.35);
+        }
+        .support-notice-inner {
+            width: min(1200px, 92%);
+            margin: 0 auto;
+            padding: 16px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 28px;
+        }
+        .support-copy { min-width: 0; }
+        .support-eyebrow {
+            display: inline-block;
+            margin-bottom: 5px;
+            color: #c084fc;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1.8px;
+        }
+        .support-copy h2 {
+            margin: 0 0 5px;
+            color: #ffffff;
+            font-size: clamp(20px, 2.4vw, 27px);
+        }
+        .support-copy p {
+            margin: 0 0 7px;
+            color: #d8d9e8;
+            line-height: 1.5;
+        }
+        .telegram-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: #ffffff;
+            font-weight: 800;
+            text-decoration: none;
+            background: linear-gradient(90deg, #713df2, #a33ff0);
+            padding: 8px 15px;
+            border-radius: 9px;
+        }
+        .telegram-link:hover { filter: brightness(1.12); }
+
+        .telegram-float {
+            position: fixed;
+            right: 24px;
+            bottom: 24px;
+            z-index: 9999;
+            width: 58px;
+            height: 58px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #229ED9;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .telegram-float:hover {
+            transform: translateY(-4px) scale(1.04);
+            box-shadow: 0 12px 28px rgba(34, 158, 217, 0.4);
+        }
+        .telegram-float svg {
+            width: 31px;
+            height: 31px;
+            display: block;
+        }
+        .telegram-float:focus-visible {
+            outline: 3px solid #ffffff;
+            outline-offset: 4px;
+        }
+        @media (max-width: 600px) {
+            .telegram-float {
+                right: 16px;
+                bottom: 16px;
+                width: 54px;
+                height: 54px;
+            }
+        }
+        .course-card .coming-soon {
+            cursor: not-allowed;
+            opacity: 0.8;
+        }
+        @media (max-width: 600px) {
+            .support-notice-inner {
+                width: min(92%, 440px);
+                flex-direction: column;
+                text-align: center;
+                gap: 12px;
+                padding: 16px 0 18px;
+            }
+            .support-copy p { font-size: 14px; }
+        }
+    </style>
+
+    <style>
+        .course-card .coming-soon {
+            cursor: not-allowed;
+            opacity: 0.8;
+        }
+    </style>
+
+</head>
+<body>
+
+
+<header>
+        <h2>StudyZone<span>.</span></h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Courses</a>
+            <a href="#">Study Material</a>
+            <a href="#">About</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="content">
+            <h1>Learn Today,<br>
+                <span>Lead Tomorrow.</span>
+            </h1>
+            <p>Your journey to success starts here.
+               Learn smarter with StudyZone.</p>
+        </div>
+    </section>
+
+<section class="courses" id="courses">
+
+    <div class="section-title">
+        <span>OUR PROGRAMS</span>
+        <h2>Explore Our Courses</h2>
+        <p>Choose your learning path and start your journey.</p>
+    </div>
+
+    <div class="course-container">
+
+        <div class="course-card">
+    <div class="course-icon">🎓</div>
+    <h3>CUET UG</h3>
+    <p>University entrance exam preparation.</p>
+    <a href="cuet.html">Explore →</a>
+</div>
+
+        <div class="course-card">
+            <div class="course-icon">📘</div>
+            <h3>Class 9th</h3>
+            <p>Build your strong foundation.</p>
+            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon">🎓</div>
+            <h3>Class 10th</h3>
+            <p>Prepare for board examinations.</p>
+            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon">📚</div>
+            <h3>Class 11th</h3>
+            <p>Discover advanced learning.</p>
+            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon">🚀</div>
+            <h3>Class 12th</h3>
+            <p>Get ready for your future.</p>
+            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon">⚡</div>
+            <h3>JEE Main</h3>
+            <p>Engineering entrance preparation.</p>
+            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon">🧬</div>
+            <h3>NEET</h3>
+            <p>Medical entrance preparation.</p>
+            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon">⚖️</div>
+            <h3>CLAT</h3>
+            <p>Law entrance preparation.</p>
+            <button type="button" class="coming-soon" disabled aria-disabled="true">Coming Soon</button>
+        </div>
+
+
+
+
+    </div>
+</section>
+
+    <section class="support-notice" aria-label="StudyZone support notice">
+        <div class="support-notice-inner">
+            <div class="support-copy">
+                <span class="support-eyebrow">STUDYZONE SUPPORT</span>
+                <h2>Need any help or support?</h2>
+                <p>Kisi bhi support ya help ke liye Telegram par DM karein:</p>
+                <a class="telegram-link" href="https://t.me/StudyZone_Support" target="_blank" rel="noopener noreferrer">https://t.me/StudyZone_Support <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+    </section>
+
+    <a class="telegram-float" href="https://t.me/StudyZone_Support" target="_blank" rel="noopener noreferrer" aria-label="Chat with StudyZone Support on Telegram" title="Telegram Support">
+        <svg viewBox="0 0 24 24" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#ffffff" d="M21.7 4.4 18.5 19.6c-.24 1.08-.87 1.35-1.77.84l-4.9-3.61-2.36 2.27c-.26.26-.48.48-.98.48l.35-4.99 9.08-8.2c.39-.35-.08-.55-.6-.2L6.1 13.36l-4.77-1.5c-1.04-.33-1.06-1.04.22-1.55L20.2 3.1c.86-.32 1.61.2 1.5 1.3Z"/>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

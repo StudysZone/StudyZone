@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Full Chapter Test 3 | Real Numbers | StudyZone 2027</title>
+<link rel="stylesheet" href="style.css">
+<style>
+    .test-wrap{max-width:1100px;margin:auto;padding:42px 22px}
+    .test-hero{text-align:center;margin-bottom:30px}
+    .test-hero h1{font-size:clamp(28px,4vw,42px);margin:12px 0}
+    .test-hero h1 span{color:#b45cff}
+    .test-hero p{color:#b8bfd3;line-height:1.7}
+    .back-link{display:inline-block;color:#c084fc;text-decoration:none;margin-bottom:24px}
+    .test-meta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:18px 0}
+    .meta-pill{background:#302052;color:#e9d5ff;padding:8px 14px;border-radius:30px;font-size:13px}
+    .progress-panel{background:#192447;border:1px solid #49316f;padding:18px;border-radius:15px;margin-bottom:25px}
+    .progress-top{display:flex;justify-content:space-between;gap:12px;color:#cbd5e1;font-size:14px;margin-bottom:12px}
+    .progress-track{height:9px;background:#080d20;border-radius:20px;overflow:hidden}
+    .progress-fill{height:100%;width:0;background:linear-gradient(90deg,#6545ff,#b34dff);transition:width .25s}
+    .question-card{background:linear-gradient(145deg,#192447,#11172d);border:1px solid #49316f;border-radius:16px;padding:23px;margin-bottom:18px}
+    .question-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}
+    .question-number{color:#c084fc;font-weight:700}
+    .mark-pill{background:#302052;color:#d8b4fe;padding:6px 12px;border-radius:20px;font-size:12px;white-space:nowrap}
+    .question-prompt{font-size:17px;line-height:1.7;margin:0 0 17px;font-weight:600}
+    .options-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .option-label{display:flex;align-items:flex-start;gap:10px;padding:14px;background:#0d1530;border:1px solid #49316f;border-radius:10px;cursor:pointer;color:#e2e8f0;line-height:1.6;min-width:0}
+    .option-label input{accent-color:#a855f7;margin-top:4px;flex-shrink:0}
+    .option-label strong{color:#c084fc;flex-shrink:0}
+    .option-label:hover{border-color:#a855f7}
+    .option-label.option-correct{background:#123d32;border-color:#22c55e;color:#bbf7d0}
+    .option-label.option-wrong{background:#451e2a;border-color:#ef4444;color:#fecaca}
+    .test-actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}
+    .test-btn{border:0;border-radius:10px;padding:14px 24px;font-size:15px;cursor:pointer;color:white;background:linear-gradient(45deg,#6545ff,#b34dff)}
+    .test-btn.secondary{background:#192447;border:1px solid #6545ff}
+    .test-btn:disabled{opacity:.6;cursor:not-allowed}
+    .result-box{background:linear-gradient(145deg,#24194a,#11172d);border:1px solid #a855f7;border-radius:18px;padding:27px;text-align:center;margin:30px 0}
+    .result-box h2{color:#c084fc;margin-bottom:10px}
+    .score{font-size:42px;font-weight:800;margin:10px 0}
+    .result-box p{color:#cbd5e1;line-height:1.7}
+    .answer-key{margin-top:35px}
+    .answer-key h2{font-size:27px;color:#c084fc;margin-bottom:18px}
+    .key-item{background:#11172d;border:1px solid #49316f;border-radius:12px;padding:17px;margin-bottom:12px;color:#d0d7e8;line-height:1.7}
+    .key-item.key-correct{border-left:4px solid #22c55e}
+    .key-item.key-wrong{border-left:4px solid #ef4444}
+    .key-head{display:flex;justify-content:space-between;gap:10px;margin-bottom:8px}
+    .key-head strong{color:#c084fc}
+    .key-correct .key-head span{color:#86efac}
+    .key-wrong .key-head span{color:#fca5a5}
+    .key-item p{margin:6px 0}
+    @media(max-width:650px){.test-wrap{padding:28px 15px}.question-card{padding:18px}.question-prompt{font-size:16px}.options-grid{grid-template-columns:1fr}.test-actions{flex-direction:column}.test-btn{width:100%}.score{font-size:36px}}
+
+    .download-actions{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 26px}
+    .download-actions .test-btn{flex:1 1 220px}
+    .download-actions .test-btn:disabled{opacity:.45;cursor:not-allowed}
+    .download-help{color:#9ca9c5;font-size:13px;line-height:1.6;margin:-12px 0 24px}
+    @media(max-width:650px){.download-actions{flex-direction:column}.download-actions .test-btn{width:100%}}
+    @media print{
+        @page{size:A4;margin:14mm}
+        body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+        header,footer,.back-link,.progress-panel,.download-actions,.test-actions{display:none!important}
+        .test-wrap{max-width:none!important;padding:0!important;margin:0!important}
+        .test-hero{margin:0 0 18px!important;text-align:left!important}
+        .test-hero p,.test-hero h1,.test-hero h1 span{color:#111!important}
+        .test-meta{justify-content:flex-start!important}
+        .meta-pill{background:#eee!important;color:#111!important;border:1px solid #bbb}
+        .question-card{background:#fff!important;color:#111!important;border:1px solid #bbb!important;border-radius:7px!important;padding:14px!important;margin-bottom:12px!important;break-inside:avoid;page-break-inside:avoid}
+        .question-number,.question-prompt,.mark-pill{color:#111!important}
+        .mark-pill{background:#eee!important;border:1px solid #bbb}
+        .options-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+        .option-label{background:#fff!important;color:#111!important;border:1px solid #ccc!important;padding:9px!important}
+        .option-label input{display:none!important}
+        .option-label strong{color:#111!important}
+        .result-box{display:none!important}
+        body.print-paper #answerKey{display:none!important}
+        body.print-key #questions,body.print-key .test-meta,body.print-key .test-hero p:last-of-type{display:none!important}
+        body.print-key .test-hero{margin-bottom:18px!important}
+        body.print-key #answerKey{display:block!important;margin-top:0!important}
+        body.print-key #answerKey h2{color:#111!important;font-size:22px!important}
+        body.print-key .key-item{background:#fff!important;color:#111!important;border:1px solid #bbb!important;border-radius:7px!important;padding:12px!important;break-inside:avoid;page-break-inside:avoid}
+        body.print-key .key-head strong,body.print-key .key-head span,body.print-key .key-item p{color:#111!important}
+        body.print-key .key-correct,body.print-key .key-wrong{border-left:3px solid #777!important}
+    }
+
+</style>
+</head>
+<body data-test="3">
+<header><h2>StudyZone<span>.</span></h2><nav><a href="index.html">Home</a><a href="class10.html">Class 10</a><a href="mathematics.html">Mathematics</a><a href="tests-1.html">All Tests</a></nav></header>
+<main class="test-wrap">
+<a href="tests-1.html" class="back-link">← Back to All Chapter Tests</a>
+<div class="test-hero"><p>CBSE CLASS 10 | MATHEMATICS | 2027</p><h1>Full Chapter <span>Test 3</span></h1><p>Chapter 1 – Real Numbers</p><div class="test-meta"><span class="meta-pill">30 Questions</span><span class="meta-pill">30 Marks</span><span class="meta-pill">Answer Key after submission</span></div></div>
+<div class="progress-panel"><div class="progress-top"><span id="progressText">Attempted: 0 / 30</span><span>Progress</span></div><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div></div>
+<div class="download-actions">
+    <button class="test-btn secondary" type="button" id="downloadPaper">⬇ Download Question Paper (PDF)</button>
+    <button class="test-btn secondary" type="button" id="downloadKey" disabled>⬇ Download Answer Key (PDF)</button>
+</div>
+<p class="download-help">PDF save karne ke liye button click karein, phir browser ke print dialog mein Destination: “Save as PDF” select karein.</p>
+<div id="questions"></div>
+<div class="test-actions"><button class="test-btn" id="submitTest">Submit Test</button><button class="test-btn secondary" id="resetTest">Reset Test</button></div>
+<section class="result-box" id="resultBox" hidden><h2>Test Result</h2><p class="score" id="scoreText">0 / 30</p><p id="percentText"></p><p id="resultMessage"></p></section>
+<section class="answer-key" id="answerKey" hidden></section>
+</main>
+<footer><p>© 2027 StudyZone. Learn Without Limits.</p></footer>
+<script src="test-data.js"></script><script src="test-engine.js"></script>
+</body></html>

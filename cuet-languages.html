@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CUET UG 2026 Language Tests | StudyZone</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .language-page {
+            width: min(1100px, 100%);
+            margin: 0 auto;
+            padding: 42px 28px 70px;
+            box-sizing: border-box;
+        }
+        .language-back {
+            display: inline-block;
+            color: #c084fc;
+            text-decoration: none;
+            margin-bottom: 24px;
+        }
+        .language-hero {
+            min-height: 0;
+            display: block;
+            padding: 42px 24px;
+            margin: 0 auto 34px;
+            text-align: center;
+            background: radial-gradient(circle at 50% 20%, #39206d 0%, transparent 70%);
+            border-radius: 22px;
+        }
+        .language-hero .eyebrow {
+            color: #c084fc;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+        }
+        .language-hero h1 {
+            font-size: clamp(32px, 5vw, 48px);
+            line-height: 1.15;
+            margin: 14px 0;
+        }
+        .language-hero h1 span { color: #b45cff; }
+        .language-hero p {
+            max-width: 640px;
+            margin: 0 auto;
+            color: #c5cbe0;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        .language-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+        .language-card {
+            display: block;
+            min-width: 0;
+            padding: 30px;
+            color: #fff;
+            text-decoration: none;
+            background: linear-gradient(145deg, #192447, #11172d);
+            border: 1px solid #49316f;
+            border-radius: 18px;
+            transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+        }
+        .language-card:hover {
+            transform: translateY(-6px);
+            border-color: #a855f7;
+            box-shadow: 0 12px 28px #7028a744;
+        }
+        .language-card {
+            position: relative;
+            min-height: 300px;
+        }
+        .language-card .code {
+            display: table;
+            color: #d8b4fe;
+            background: #302052;
+            border-radius: 20px;
+            padding: 7px 13px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: .3px;
+            margin: 0 0 34px auto;
+        }
+        .language-card .language-icon {
+            font-size: 34px;
+            margin: 18px 0 12px;
+        }
+        .language-card h2 {
+            font-size: 25px;
+            margin: 0 0 8px;
+            line-height: 1.2;
+        }
+        .language-card p {
+            color: #b8bfd3;
+            font-size: 14px;
+            line-height: 1.65;
+        }
+        .language-card .open-link {
+            display: inline-block;
+            margin-top: 18px;
+            color: #c084fc;
+            font-size: 14px;
+            font-weight: 700;
+        }
+        .language-notice {
+            max-width: 850px;
+            margin: 26px auto 0;
+            padding: 17px 20px;
+            background: #151b36;
+            border-left: 4px solid #a855f7;
+            border-radius: 10px;
+            color: #d6d9e8;
+            font-size: 13px;
+            line-height: 1.75;
+        }
+
+        .exam-summary {
+            max-width: 1000px;
+            margin: 34px auto 0;
+            padding: 26px;
+            background: linear-gradient(145deg, #151d3b, #10172d);
+            border: 1px solid #49316f;
+            border-radius: 18px;
+        }
+        .exam-summary h2 {
+            margin: 0 0 20px;
+            text-align: center;
+            font-size: 22px;
+        }
+        .exam-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 14px;
+        }
+        .exam-item {
+            padding: 16px;
+            border-radius: 12px;
+            background: #0d1530;
+            text-align: center;
+        }
+        .exam-item strong, .exam-item span {
+            display: block;
+        }
+        .exam-item strong {
+            color: #c084fc;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        .exam-item span {
+            color: #d6d9e8;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+        .exam-syllabus {
+            margin-top: 18px;
+            padding: 17px;
+            background: #0d1530;
+            border-left: 4px solid #a855f7;
+            border-radius: 10px;
+            color: #d6d9e8;
+            line-height: 1.7;
+        }
+        .exam-syllabus strong { color: #c084fc; }
+        .exam-syllabus p { margin-top: 6px; }
+        .source-note {
+            margin-top: 16px;
+            color: #9da8c4;
+            font-size: 12px;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        @media (max-width: 650px) {
+            .language-page { padding: 28px 16px 48px; }
+            .language-hero { padding: 30px 12px; margin-bottom: 22px; }
+            .language-grid { grid-template-columns: 1fr; gap: 16px; }
+            .exam-summary { padding: 20px 16px; }
+            .exam-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .language-card { padding: 24px; min-height: 270px; }
+            .language-card .code { margin-bottom: 28px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h2>StudyZone<span>.</span></h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cuet.html">CUET UG</a>
+        <a href="cuet-domain-subjects.html">Domain Subjects</a>
+    </nav>
+</header>
+
+<main class="language-page">
+    <a class="language-back" href="cuet.html">← Back to CUET Dashboard</a>
+
+    <section class="language-hero">
+        <div class="eyebrow">CUET UG 2026 · LANGUAGE TESTS</div>
+        <h1>Choose Your <span>Language</span></h1>
+        <p>Select English or Hindi to open its StudyZone subject page and access practice resources.</p>
+    </section>
+
+    <section class="language-grid" aria-label="Available language tests">
+        <a class="language-card" href="cuet-subject.html?code=101">
+            <span class="code">SUBJECT CODE 101</span>
+            <h2>English</h2>
+            <p>CUET UG 2026 Language Test · Reading comprehension, vocabulary and literary aptitude.</p>
+            <span class="open-link">Open English →</span>
+        </a>
+        <a class="language-card" href="cuet-subject.html?code=102">
+            <span class="code">SUBJECT CODE 102</span>
+            <h2>Hindi</h2>
+            <p>CUET UG 2026 Language Test · Reading comprehension, vocabulary and literary aptitude.</p>
+            <span class="open-link">Open Hindi →</span>
+        </a>
+    </section>
+
+    <div class="language-notice">
+        <strong>2026 language list note:</strong> StudyZone displays English and Hindi only. The official CUET UG 2026 bulletin lists 13 language options; this page intentionally shows these two selected languages.
+    </div>
+
+    <section class="exam-summary" aria-label="CUET UG 2026 exam pattern">
+        <h2>CUET UG 2026 · Language Test Pattern</h2>
+        <div class="exam-grid">
+            <div class="exam-item"><strong>Mode</strong><span>Computer Based Test (CBT)</span></div>
+            <div class="exam-item"><strong>Questions</strong><span>50 compulsory MCQs</span></div>
+            <div class="exam-item"><strong>Duration</strong><span>60 minutes per test paper</span></div>
+            <div class="exam-item"><strong>Marking</strong><span>+5 correct · −1 incorrect</span></div>
+        </div>
+        <div class="exam-syllabus">
+            <strong>Language syllabus focus</strong>
+            <p>Reading comprehension based on factual, literary and narrative passages, along with literary aptitude and vocabulary.</p>
+        </div>
+        <p class="source-note">Based on the official NTA CUET (UG) 2026 Information Bulletin. Check university programme requirements before selecting test papers.</p>
+    </section>
+</main>
+
+<footer><p>© 2026 StudyZone. Learn Without Limits.</p></footer>
+</body>
+</html>

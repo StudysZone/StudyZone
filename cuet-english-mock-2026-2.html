@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CUET English Full Mock Test 2 2026 | StudyZone</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.mock-page{width:min(1180px,100%);margin:auto;padding:34px 22px 70px;box-sizing:border-box}
+.mock-back{display:inline-block;color:#c084fc;text-decoration:none;font-weight:700;margin-bottom:22px}
+.mock-hero{text-align:center;padding:36px 20px;border-radius:22px;background:radial-gradient(circle at 50% 10%,#39206d 0%,transparent 74%);margin-bottom:22px}
+.mock-eyebrow{color:#c084fc;font-size:12px;font-weight:800;letter-spacing:2px}
+.mock-hero h1{font-size:clamp(30px,5vw,46px);line-height:1.15;margin:13px 0}
+.mock-hero h1 span{color:#b45cff}
+.mock-hero p{color:#cbd5e1;line-height:1.7;max-width:780px;margin:0 auto}
+.mock-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0}
+.mock-stat{background:#192447;border:1px solid #49316f;border-radius:14px;padding:15px;text-align:center}
+.mock-stat strong{display:block;color:#c084fc;font-size:19px;margin-bottom:5px}
+.mock-stat span{font-size:13px;color:#d6d9e8}
+.mock-notice{background:#151b36;border-left:4px solid #a855f7;border-radius:10px;padding:15px 18px;color:#d6d9e8;line-height:1.7;font-size:14px;margin:18px 0 24px}
+.mock-panel{background:linear-gradient(145deg,#192447,#11172d);border:1px solid #49316f;border-radius:18px;padding:22px;margin-bottom:20px}
+.mock-start{text-align:center;padding:34px 22px}
+.mock-start h2{font-size:26px;color:#c084fc;margin-bottom:12px}
+.mock-start p{color:#cbd5e1;line-height:1.8;max-width:760px;margin:0 auto 22px}
+.mock-btn{border:0;border-radius:11px;padding:13px 21px;background:linear-gradient(45deg,#6545ff,#b34dff);color:#fff;font-weight:800;font-size:15px;cursor:pointer;transition:.2s}
+.mock-btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px #914cff55}
+.mock-btn.secondary{background:#192447;border:1px solid #6545ff}
+.mock-btn:disabled{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}
+.mock-hidden{display:none!important}
+.mock-toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:17px}
+.mock-timer{font-size:22px;font-weight:900;color:#fff;background:#302052;border:1px solid #6545ff;padding:10px 16px;border-radius:12px;font-variant-numeric:tabular-nums}
+.mock-timer.warning{color:#fecaca;border-color:#ef4444;background:#451e2a}
+.mock-progress-wrap{flex:1;min-width:180px}
+.mock-progress-label{display:flex;justify-content:space-between;color:#cbd5e1;font-size:13px;margin-bottom:8px;gap:10px}
+.mock-progress{height:9px;background:#080d20;border-radius:20px;overflow:hidden}
+.mock-progress>div{height:100%;width:0;background:linear-gradient(90deg,#6545ff,#b34dff);transition:width .2s}
+.mock-layout{display:grid;grid-template-columns:minmax(0,1fr) 245px;gap:18px;align-items:start}
+.mock-question-area{min-width:0}
+.mock-qtop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.mock-qnum{color:#c084fc;font-weight:800}
+.mock-qtag{font-size:12px;color:#e9d5ff;background:#302052;padding:6px 10px;border-radius:30px}
+.mock-passage{background:#0d1530;border:1px solid #49316f;border-radius:12px;padding:17px;margin-bottom:18px}
+.mock-passage h3{color:#c084fc;margin:0 0 9px;font-size:17px}
+.mock-passage p{color:#dce3f3;line-height:1.85;margin:0;font-size:15px;white-space:pre-line}
+.mock-question{font-size:19px;line-height:1.65;margin:10px 0 20px;color:#fff}
+.mock-options{display:grid;gap:11px}
+.mock-option{display:flex;align-items:flex-start;gap:11px;padding:14px;border-radius:11px;border:1px solid #49316f;background:#0d1530;color:#e5e7eb;line-height:1.55;cursor:pointer;transition:.15s}
+.mock-option:hover{border-color:#a855f7;background:#171d3d}
+.mock-option input{margin-top:4px;accent-color:#a855f7;flex-shrink:0}
+.mock-option.selected{border-color:#a855f7;background:#29204b}
+.mock-controls{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-top:24px}
+.mock-controls-left,.mock-controls-right{display:flex;gap:9px;flex-wrap:wrap}
+.mock-nav{position:sticky;top:14px}
+.mock-nav h3{margin:0 0 8px;color:#c084fc;font-size:18px}
+.mock-nav p{color:#aeb9d3;font-size:12px;line-height:1.6;margin:0 0 14px}
+.mock-number-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.mock-number{aspect-ratio:1;border:1px solid #49316f;border-radius:8px;background:#0d1530;color:#e5e7eb;font-weight:800;cursor:pointer}
+.mock-number.current{outline:2px solid #c084fc;border-color:#c084fc}
+.mock-number.answered{background:#214b3c;border-color:#22c55e;color:#dcfce7}
+.mock-number.review{background:#503b18;border-color:#f59e0b;color:#fef3c7}
+.mock-legend{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:15px;color:#cbd5e1;font-size:11px}
+.mock-legend span{display:flex;align-items:center;gap:6px}
+.mock-dot{width:10px;height:10px;border-radius:3px;background:#0d1530;border:1px solid #49316f;display:inline-block}
+.mock-dot.green{background:#214b3c;border-color:#22c55e}.mock-dot.amber{background:#503b18;border-color:#f59e0b}.mock-dot.purple{background:#302052;border-color:#c084fc}
+.mock-result{text-align:center;padding:30px 22px}
+.mock-result h2{color:#c084fc;font-size:28px;margin-bottom:8px}
+.mock-score{font-size:48px;font-weight:900;margin:12px 0;font-variant-numeric:tabular-nums}
+.mock-result p{color:#cbd5e1;line-height:1.7}
+.mock-breakdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:17px 0}
+.mock-breakdown span{background:#0d1530;border:1px solid #49316f;border-radius:10px;padding:10px 14px;color:#e5e7eb;font-size:13px}
+.mock-review-item{text-align:left;background:#0d1530;border:1px solid #49316f;border-radius:12px;padding:17px;margin:13px 0;break-inside:avoid}
+.mock-review-item h4{font-size:15px;line-height:1.6;margin:0 0 10px;color:#fff}
+.mock-review-item p{font-size:13px;line-height:1.7;margin:7px 0;color:#cbd5e1}
+.mock-review-item .right{color:#86efac}.mock-review-item .wrong{color:#fca5a5}.mock-review-item .blank{color:#fcd34d}
+.mock-small{font-size:12px;color:#9faaca;line-height:1.6;margin-top:16px}
+@media(max-width:850px){.mock-layout{grid-template-columns:1fr}.mock-nav{position:static;order:-1}.mock-number-grid{grid-template-columns:repeat(10,minmax(0,1fr))}.mock-number{aspect-ratio:1.2}}
+@media(max-width:600px){.mock-page{padding:22px 14px 50px}.mock-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.mock-panel{padding:16px}.mock-hero{padding:28px 13px}.mock-question{font-size:17px}.mock-number-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.mock-number{aspect-ratio:1}.mock-controls{flex-direction:column}.mock-controls-left,.mock-controls-right{width:100%}.mock-controls .mock-btn{flex:1}.mock-timer{font-size:20px}}
+@media print{body{background:#fff!important;color:#111!important}.mock-page{width:100%;padding:0}.mock-back,header,footer,.mock-start,.mock-toolbar,.mock-nav,.mock-controls,.mock-notice,.mock-stats{display:none!important}.mock-panel,.mock-review-item,.mock-passage{background:#fff!important;color:#111!important;border:1px solid #aaa}.mock-result p,.mock-review-item p,.mock-review-item h4,.mock-passage p{color:#111!important}.mock-review-item{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><h2>StudyZone<span>.</span></h2><nav><a href="index.html">Home</a><a href="cuet.html">CUET UG</a><a href="cuet-subject.html?code=101">English</a></nav></header>
+<main class="mock-page">
+<a class="mock-back" href="cuet-resource.html?code=101&type=mock">← Back to English Mock Tests</a>
+<section class="mock-hero">
+  <div class="mock-eyebrow">CUET UG 2026 · ENGLISH · CODE 101</div>
+  <h1>Full-Length <span>Mock Test 2</span></h1>
+  <p>Mock Test 2: 50 fresh original StudyZone MCQs based on the CUET UG 2026 English syllabus. Attempt the test under timed conditions and review your answers after submission.</p>
+</section>
+<div class="mock-stats">
+  <div class="mock-stat"><strong>50</strong><span>Compulsory MCQs</span></div>
+  <div class="mock-stat"><strong>60 min</strong><span>Time limit</span></div>
+  <div class="mock-stat"><strong>+5 / −1</strong><span>Marking scheme</span></div>
+  <div class="mock-stat"><strong>250</strong><span>Maximum marks</span></div>
+</div>
+<div class="mock-notice"><strong>Important:</strong> This is an original StudyZone mock test, not an official NTA question paper. The 2026 pattern shown here is 50 compulsory questions in 60 minutes; correct +5, incorrect −1 and unanswered 0. <a href="https://examination.nta.gov.in/cms/uploads/cuet_Information_Bulletin_2026_08655b0f87.pdf" target="_blank" rel="noopener" style="color:#c084fc">View official NTA bulletin ↗</a></div>
+<section class="mock-panel mock-start" id="startPanel">
+  <h2>Ready to Begin?</h2>
+  <p>The timer starts only after you select <strong>Start Test</strong>. You can move between questions, change an answer, clear a response, or mark a question for review. When the timer ends, the test is submitted automatically.</p>
+  <button class="mock-btn" id="startBtn">Start Mock Test 2 →</button>
+  <div class="mock-small">Tip: Attempt all questions. A wrong answer carries a one-mark penalty; a blank answer carries no penalty.</div>
+</section>
+<section id="testPanel" class="mock-hidden">
+  <div class="mock-toolbar">
+    <div class="mock-timer" id="timer">60:00</div>
+    <div class="mock-progress-wrap"><div class="mock-progress-label"><span id="progressText">Answered 0 of 50</span><span id="progressPercent">0%</span></div><div class="mock-progress"><div id="progressBar"></div></div></div>
+  </div>
+  <div class="mock-layout">
+    <div class="mock-question-area">
+      <section class="mock-panel" id="questionPanel"></section>
+      <div class="mock-controls">
+        <div class="mock-controls-left">
+          <button class="mock-btn secondary" id="prevBtn">← Previous</button>
+          <button class="mock-btn secondary" id="nextBtn">Next →</button>
+        </div>
+        <div class="mock-controls-right">
+          <button class="mock-btn secondary" id="clearBtn">Clear Response</button>
+          <button class="mock-btn secondary" id="reviewBtn">☆ Mark for Review</button>
+        </div>
+      </div>
+      <div class="mock-controls" style="justify-content:flex-end"><button class="mock-btn" id="submitBtn">Submit Test</button></div>
+    </div>
+    <aside class="mock-panel mock-nav">
+      <h3>Question Palette</h3>
+      <p>Select a number to move to that question. Green = answered, amber = marked for review, purple outline = current.</p>
+      <div class="mock-number-grid" id="numberGrid"></div>
+      <div class="mock-legend">
+        <span><i class="mock-dot green"></i> Answered</span>
+        <span><i class="mock-dot amber"></i> Review</span>
+        <span><i class="mock-dot purple"></i> Current</span>
+        <span><i class="mock-dot"></i> Unanswered</span>
+      </div>
+    </aside>
+  </div>
+</section>
+<section class="mock-panel mock-result mock-hidden" id="resultPanel">
+  <h2>Test Submitted</h2>
+  <p>Your CUET English Mock Test 2 result</p>
+  <div class="mock-score" id="finalScore">0 / 250</div>
+  <p id="resultMessage"></p>
+  <div class="mock-breakdown" id="resultBreakdown"></div>
+  <div class="mock-controls" style="justify-content:center">
+    <button class="mock-btn" id="printResultBtn">Download / Print Result</button>
+    <button class="mock-btn secondary" id="retakeBtn">↻ Retake Test</button>
+  </div>
+  <p class="mock-small">Answer key and explanations are shown below. This is a practice score, not an official NTA score.</p>
+</section>
+<section id="reviewPanel" class="mock-hidden">
+  <h2 class="section-title" style="color:#c084fc;margin:30px 0 14px">Answer Key & Explanations</h2>
+  <div id="reviewContent"></div>
+</section>
+</main>
+<footer><p>© 2026 StudyZone. Learn Without Limits.</p></footer>
+
+<script>
+const PASSAGES = {
+  "factual": {
+    "title": "Passage 1 · Factual",
+    "text": "A group of residents created a tree register to understand the condition of trees in their neighbourhood. Volunteers recorded each tree's location, approximate size and visible condition. They did not make technical diagnoses; instead, they shared the observations with the municipal horticulture team. The register helped officials identify streets where young trees needed watering and places where branches required professional inspection. Residents also learned that planting a tree was only the beginning of its care. Watering during dry months, protecting young trunks and leaving enough space around roots were all important. The group updated the register twice a year so that changes could be noticed. Its organisers said the exercise worked because residents collected consistent information and the municipal team used it to plan practical maintenance."
+  },
+  "narrative": {
+    "title": "Passage 2 · Narrative",
+    "text": "While clearing an old cupboard, Naina found a folded map tucked inside a sketchbook. The map showed a walking route through the neighbourhood, with small marks beside a pond, a bakery and a narrow lane. Her grandfather explained that he had drawn it years earlier for a visiting cousin who wanted to explore the area without missing its quieter places. Naina recognised the pond but discovered that the bakery had become a bookshop. She decided to walk the route and add notes about what had changed. When she returned, she placed the updated map beside the old one. Her grandfather smiled at the two versions. The streets had changed, he said, but the map still preserved the habit of looking closely."
+  },
+  "literary": {
+    "title": "Passage 3 · Literary",
+    "text": "The evening lamps appeared one by one along the lane. Their small circles of light did not push the darkness away; they softened it, making doorways and familiar steps visible. A breeze moved through the neem leaves, carrying the smell of wet earth from a courtyard. Somewhere, a radio played an old tune, faint enough to blend with the sound of bicycles passing. The town seemed to pause between the day's work and the night's rest. A child followed the patches of light as if they were stepping-stones. By the time the final lamp flickered on, the lane had become ordinary again, yet the brief glow had made its familiar details feel newly noticed."
+  }
+};
+
+const QUESTIONS = [
+  {
+    "p": "factual",
+    "tag": "Reading Comprehension",
+    "q": "What information did volunteers record in the tree register?",
+    "o": [
+      "The price and age of every tree",
+      "Location, approximate size and visible condition",
+      "The number of birds near each tree",
+      "The exact scientific name of every tree"
+    ],
+    "a": 1,
+    "e": "The passage lists location, approximate size and visible condition as the recorded details."
+  },
+  {
+    "p": "factual",
+    "tag": "Reading Comprehension",
+    "q": "Who received the residents’ observations?",
+    "o": [
+      "The municipal horticulture team",
+      "A private furniture company",
+      "The local school examination board",
+      "The neighbourhood bakery"
+    ],
+    "a": 0,
+    "e": "The residents shared their observations with the municipal horticulture team."
+  },
+  {
+    "p": "factual",
+    "tag": "Reading Comprehension",
+    "q": "Why was the register updated twice a year?",
+    "o": [
+      "To replace all old trees",
+      "To record changes over time",
+      "To calculate property taxes",
+      "To reduce the number of volunteers"
+    ],
+    "a": 1,
+    "e": "Regular updates helped the group notice changes in the trees and their condition."
+  },
+  {
+    "p": "factual",
+    "tag": "Reading Comprehension",
+    "q": "Which task did the volunteers avoid doing?",
+    "o": [
+      "Recording a tree’s location",
+      "Noting visible damage",
+      "Making technical diagnoses",
+      "Sharing observations"
+    ],
+    "a": 2,
+    "e": "The passage states that volunteers did not make technical diagnoses."
+  },
+  {
+    "p": "factual",
+    "tag": "Reading Comprehension",
+    "q": "What is the main idea of the passage?",
+    "o": [
+      "Tree planting requires no further effort",
+      "Community observations can support practical tree care",
+      "Only experts can notice trees",
+      "Registers are useful only for counting trees"
+    ],
+    "a": 1,
+    "e": "The register connected consistent community observations with municipal maintenance planning."
+  },
+  {
+    "p": "narrative",
+    "tag": "Reading Comprehension",
+    "q": "What did Naina find inside the sketchbook?",
+    "o": [
+      "A folded map",
+      "A railway ticket",
+      "A family photograph",
+      "A shopping list"
+    ],
+    "a": 0,
+    "e": "Naina found a folded map tucked inside the sketchbook."
+  },
+  {
+    "p": "narrative",
+    "tag": "Reading Comprehension",
+    "q": "Why had Naina’s grandfather drawn the original map?",
+    "o": [
+      "To mark a cycling competition",
+      "To guide a cousin around quieter local places",
+      "To record the town’s house prices",
+      "To prepare a school geography test"
+    ],
+    "a": 1,
+    "e": "He had drawn it for a cousin who wanted to explore the area without missing its quieter places."
+  },
+  {
+    "p": "narrative",
+    "tag": "Reading Comprehension",
+    "q": "What change did Naina notice on the route?",
+    "o": [
+      "The pond had disappeared",
+      "The lane had become a highway",
+      "The bakery had become a bookshop",
+      "The map had been printed in a newspaper"
+    ],
+    "a": 2,
+    "e": "Naina recognised the pond but found that the bakery had become a bookshop."
+  },
+  {
+    "p": "narrative",
+    "tag": "Reading Comprehension",
+    "q": "What did Naina decide to do?",
+    "o": [
+      "Throw the old map away",
+      "Walk the route and note the changes",
+      "Draw a map of another city",
+      "Ask the shopkeeper to close the bookshop"
+    ],
+    "a": 1,
+    "e": "She decided to walk the route and add notes about what had changed."
+  },
+  {
+    "p": "narrative",
+    "tag": "Reading Comprehension",
+    "q": "What does the grandfather’s reaction suggest?",
+    "o": [
+      "He disliked the updated map",
+      "He valued the connection between memory and present change",
+      "He wanted the old map destroyed",
+      "He had forgotten the neighbourhood"
+    ],
+    "a": 1,
+    "e": "His smile suggests he appreciated seeing the old and updated maps together."
+  },
+  {
+    "p": "literary",
+    "tag": "Reading Comprehension",
+    "q": "What is the dominant atmosphere of the literary passage?",
+    "o": [
+      "Calm and nostalgic",
+      "Chaotic and frightening",
+      "Competitive and impatient",
+      "Bitter and argumentative"
+    ],
+    "a": 0,
+    "e": "Soft light, familiar sounds and a pause between day and night create a calm, nostalgic atmosphere."
+  },
+  {
+    "p": "literary",
+    "tag": "Reading Comprehension",
+    "q": "The lamps “softened” the darkness mainly suggests that they:",
+    "o": [
+      "Removed every shadow completely",
+      "Made familiar details gently visible",
+      "Made the lane brighter than noon",
+      "Prevented bicycles from passing"
+    ],
+    "a": 1,
+    "e": "The lamps do not remove darkness; their light gently reveals doorways and steps."
+  },
+  {
+    "p": "literary",
+    "tag": "Reading Comprehension",
+    "q": "Which sense is most directly appealed to by “the smell of wet earth”?",
+    "o": [
+      "Taste",
+      "Touch",
+      "Smell",
+      "Hearing"
+    ],
+    "a": 2,
+    "e": "The phrase explicitly describes an odour, appealing to the sense of smell."
+  },
+  {
+    "p": "literary",
+    "tag": "Reading Comprehension",
+    "q": "What does the child compare the patches of light to?",
+    "o": [
+      "Stepping-stones",
+      "Paper boats",
+      "Windows",
+      "Footprints"
+    ],
+    "a": 0,
+    "e": "The child follows the patches of light as if they were stepping-stones."
+  },
+  {
+    "p": "literary",
+    "tag": "Reading Comprehension",
+    "q": "What effect does the final lamp have on the lane?",
+    "o": [
+      "It makes the lane unfamiliar",
+      "It brings the brief moment of noticing to a close",
+      "It stops the radio",
+      "It changes the town’s route"
+    ],
+    "a": 1,
+    "e": "The lane becomes ordinary again, though the brief glow has made familiar details feel newly noticed."
+  },
+  {
+    "tag": "Vocabulary",
+    "q": "Choose the synonym of “candid”.",
+    "o": [
+      "Secretive",
+      "Frank",
+      "Confused",
+      "Careless"
+    ],
+    "a": 1,
+    "e": "Candid means truthful and direct; frank is the closest synonym."
+  },
+  {
+    "tag": "Vocabulary",
+    "q": "Choose the antonym of “scarce”.",
+    "o": [
+      "Limited",
+      "Rare",
+      "Plentiful",
+      "Insufficient"
+    ],
+    "a": 2,
+    "e": "Plentiful means available in abundance, the opposite of scarce."
+  },
+  {
+    "tag": "Vocabulary",
+    "q": "Choose the synonym of “preserve”.",
+    "o": [
+      "Protect",
+      "Waste",
+      "Divide",
+      "Ignore"
+    ],
+    "a": 0,
+    "e": "Preserve means to keep safe or maintain; protect is the closest synonym."
+  },
+  {
+    "tag": "Vocabulary",
+    "q": "Choose the word closest in meaning to “cautious”.",
+    "o": [
+      "Reckless",
+      "Careful",
+      "Impatient",
+      "Careless"
+    ],
+    "a": 1,
+    "e": "Cautious means careful to avoid danger or mistakes."
+  },
+  {
+    "tag": "Vocabulary",
+    "q": "Choose the antonym of “rigid”.",
+    "o": [
+      "Stiff",
+      "Strict",
+      "Flexible",
+      "Fixed"
+    ],
+    "a": 2,
+    "e": "Flexible means able to bend or change; it is opposite to rigid."
+  },
+  {
+    "tag": "Vocabulary",
+    "q": "Choose the antonym of “hostile”.",
+    "o": [
+      "Unfriendly",
+      "Aggressive",
+      "Friendly",
+      "Harsh"
+    ],
+    "a": 2,
+    "e": "Friendly expresses goodwill, the opposite of hostile."
+  },
+  {
+    "tag": "Vocabulary",
+    "q": "Choose the synonym of “evident”.",
+    "o": [
+      "Obvious",
+      "Hidden",
+      "Doubtful",
+      "Unclear"
+    ],
+    "a": 0,
+    "e": "Evident means clearly seen or understood; obvious is a synonym."
+  },
+  {
+    "tag": "Vocabulary",
+    "q": "Choose the antonym of “modest”.",
+    "o": [
+      "Humble",
+      "Unassuming",
+      "Arrogant",
+      "Reserved"
+    ],
+    "a": 2,
+    "e": "Arrogant describes excessive self-importance and contrasts with modest."
+  },
+  {
+    "tag": "Vocabulary",
+    "q": "Choose the synonym of “commence”.",
+    "o": [
+      "Conclude",
+      "Begin",
+      "Postpone",
+      "Refuse"
+    ],
+    "a": 1,
+    "e": "Commence means to begin."
+  },
+  {
+    "tag": "Vocabulary",
+    "q": "Choose the antonym of “ascend”.",
+    "o": [
+      "Climb",
+      "Rise",
+      "Descend",
+      "Approach"
+    ],
+    "a": 2,
+    "e": "Descend means to move down, the opposite of ascend."
+  },
+  {
+    "tag": "Correct Word",
+    "q": "Choose the correct word: Each of the reports ____ a different conclusion.",
+    "o": [
+      "present",
+      "presents",
+      "presenting",
+      "have presented"
+    ],
+    "a": 1,
+    "e": "The subject “Each” is singular, so the singular verb “presents” is required."
+  },
+  {
+    "tag": "Correct Word",
+    "q": "Choose the correct word: The invitation was addressed ____ the principal.",
+    "o": [
+      "for",
+      "by",
+      "to",
+      "with"
+    ],
+    "a": 2,
+    "e": "The standard expression is “addressed to the principal”."
+  },
+  {
+    "tag": "Correct Word",
+    "q": "Choose the correct word: There is ____ water in the bottle than in the jug.",
+    "o": [
+      "fewer",
+      "less",
+      "many",
+      "few"
+    ],
+    "a": 1,
+    "e": "“Less” is used with the uncountable noun “water”."
+  },
+  {
+    "tag": "Correct Word",
+    "q": "Choose the correct word: She is capable ____ solving the puzzle.",
+    "o": [
+      "to",
+      "of",
+      "for",
+      "with"
+    ],
+    "a": 1,
+    "e": "The adjective “capable” is followed by the preposition “of”."
+  },
+  {
+    "tag": "Correct Word",
+    "q": "Choose the correct word: The train had left ____ we reached the station.",
+    "o": [
+      "before",
+      "although",
+      "unless",
+      "because"
+    ],
+    "a": 0,
+    "e": "“Before” correctly shows that the train left earlier than our arrival."
+  },
+  {
+    "tag": "Correct Word",
+    "q": "Choose the correct word: I prefer tea ____ coffee in the evening.",
+    "o": [
+      "than",
+      "over",
+      "to",
+      "from"
+    ],
+    "a": 2,
+    "e": "The standard construction is “prefer X to Y”."
+  },
+  {
+    "tag": "Correct Word",
+    "q": "Choose the correct word: The news ____ encouraging.",
+    "o": [
+      "are",
+      "were",
+      "is",
+      "have"
+    ],
+    "a": 2,
+    "e": "“News” is grammatically singular and takes “is”."
+  },
+  {
+    "tag": "Correct Word",
+    "q": "Choose the correct word: Please speak ____ so everyone can hear.",
+    "o": [
+      "clear",
+      "clearly",
+      "clearness",
+      "cleared"
+    ],
+    "a": 1,
+    "e": "“Clearly” is the adverb modifying the verb “speak”."
+  },
+  {
+    "tag": "Correct Word",
+    "q": "Choose the correct word: If she studies regularly, she ____ the examination.",
+    "o": [
+      "passed",
+      "will pass",
+      "would passed",
+      "passing"
+    ],
+    "a": 1,
+    "e": "The first conditional uses present simple in the if-clause and “will” in the main clause."
+  },
+  {
+    "tag": "Correct Word",
+    "q": "Choose the correct word: The furniture ____ delivered this morning.",
+    "o": [
+      "were",
+      "are",
+      "was",
+      "have"
+    ],
+    "a": 2,
+    "e": "“Furniture” is an uncountable singular noun, so “was” is correct."
+  },
+  {
+    "tag": "Sentence Rearrangement",
+    "q": "Arrange the parts: P. the revised timetable / Q. after a detailed review / R. the committee approved / S. for public release.",
+    "o": [
+      "R-P-S-Q",
+      "P-R-Q-S",
+      "Q-S-R-P",
+      "S-Q-P-R"
+    ],
+    "a": 0,
+    "e": "The sentence is: “The committee approved the revised timetable for public release after a detailed review.” The natural sequence is R-P-S-Q."
+  },
+  {
+    "tag": "Sentence Rearrangement",
+    "q": "Arrange the parts: P. along the riverbank / Q. early in the morning / R. local residents walk / S. every day.",
+    "o": [
+      "R-P-Q-S",
+      "Q-R-S-P",
+      "P-S-Q-R",
+      "S-P-R-Q"
+    ],
+    "a": 0,
+    "e": "The sentence is: “Local residents walk along the riverbank early in the morning every day.”"
+  },
+  {
+    "tag": "Sentence Rearrangement",
+    "q": "Arrange the parts: P. because the first batch was successful / Q. the workshop / R. was extended / S. by two days.",
+    "o": [
+      "Q-R-S-P",
+      "P-Q-R-S",
+      "R-S-Q-P",
+      "S-P-R-Q"
+    ],
+    "a": 0,
+    "e": "The sentence is: “The workshop was extended by two days because the first batch was successful.”"
+  },
+  {
+    "tag": "Sentence Rearrangement",
+    "q": "Arrange the parts: P. the missing files / Q. before the deadline / R. the assistant located / S. in the archive.",
+    "o": [
+      "R-P-S-Q",
+      "P-R-Q-S",
+      "Q-S-R-P",
+      "S-Q-P-R"
+    ],
+    "a": 0,
+    "e": "The sentence is: “The assistant located the missing files in the archive before the deadline.”"
+  },
+  {
+    "tag": "Sentence Rearrangement",
+    "q": "Arrange the parts: P. with a clear explanation / Q. the speaker answered / R. every question / S. from the audience.",
+    "o": [
+      "Q-R-S-P",
+      "R-Q-P-S",
+      "P-S-Q-R",
+      "S-P-R-Q"
+    ],
+    "a": 0,
+    "e": "The sentence is: “The speaker answered every question from the audience with a clear explanation.”"
+  },
+  {
+    "tag": "Matching",
+    "q": "Match the words with their meanings: 1. Candid 2. Fragile 3. Deter 4. Genuine. A. Real B. Easily damaged C. Discourage D. Frank.",
+    "o": [
+      "1-D, 2-B, 3-C, 4-A",
+      "1-A, 2-C, 3-D, 4-B",
+      "1-B, 2-D, 3-A, 4-C",
+      "1-C, 2-A, 3-B, 4-D"
+    ],
+    "a": 0,
+    "e": "Candid = frank; fragile = easily damaged; deter = discourage; genuine = real."
+  },
+  {
+    "tag": "Matching",
+    "q": "Match the words with their meanings: 1. Swift 2. Reluctant 3. Amend 4. Diminish. A. Reduce B. Quick C. Unwilling D. Correct.",
+    "o": [
+      "1-B, 2-C, 3-D, 4-A",
+      "1-C, 2-A, 3-B, 4-D",
+      "1-D, 2-B, 3-A, 4-C",
+      "1-A, 2-D, 3-C, 4-B"
+    ],
+    "a": 0,
+    "e": "Swift = quick; reluctant = unwilling; amend = correct; diminish = reduce."
+  },
+  {
+    "tag": "Matching",
+    "q": "Match the words with their meanings: 1. Benevolent 2. Inevitable 3. Brief 4. Accurate. A. Correct B. Short C. Kind D. Unavoidable.",
+    "o": [
+      "1-C, 2-D, 3-B, 4-A",
+      "1-D, 2-A, 3-C, 4-B",
+      "1-A, 2-C, 3-D, 4-B",
+      "1-B, 2-D, 3-A, 4-C"
+    ],
+    "a": 0,
+    "e": "Benevolent = kind; inevitable = unavoidable; brief = short; accurate = correct."
+  },
+  {
+    "tag": "Matching",
+    "q": "Match the words with their meanings: 1. Vacant 2. Assist 3. Predict 4. Permit. A. Allow B. Empty C. Help D. Forecast.",
+    "o": [
+      "1-B, 2-C, 3-D, 4-A",
+      "1-A, 2-D, 3-B, 4-C",
+      "1-C, 2-B, 3-A, 4-D",
+      "1-D, 2-A, 3-C, 4-B"
+    ],
+    "a": 0,
+    "e": "Vacant = empty; assist = help; predict = forecast; permit = allow."
+  },
+  {
+    "tag": "Matching",
+    "q": "Match the words with their meanings: 1. Ancient 2. Purchase 3. Rare 4. Observe. A. Buy B. Watch C. Very old D. Uncommon.",
+    "o": [
+      "1-C, 2-A, 3-D, 4-B",
+      "1-A, 2-C, 3-B, 4-D",
+      "1-D, 2-B, 3-C, 4-A",
+      "1-B, 2-D, 3-A, 4-C"
+    ],
+    "a": 0,
+    "e": "Ancient = very old; purchase = buy; rare = uncommon; observe = watch."
+  },
+  {
+    "tag": "Idioms",
+    "q": "What does the idiom “to break the ice” mean?",
+    "o": [
+      "To end a friendship",
+      "To make people feel more comfortable",
+      "To damage something cold",
+      "To avoid a conversation"
+    ],
+    "a": 1,
+    "e": "“Break the ice” means to ease tension and begin friendly interaction."
+  },
+  {
+    "tag": "Idioms",
+    "q": "What does “a blessing in disguise” mean?",
+    "o": [
+      "A hidden problem with no solution",
+      "Something that seems bad but turns out beneficial",
+      "A reward given publicly",
+      "A plan kept secret"
+    ],
+    "a": 1,
+    "e": "A blessing in disguise is an apparently bad event that later proves helpful."
+  },
+  {
+    "tag": "Phrasal Verbs",
+    "q": "The phrasal verb “put off” means:",
+    "o": [
+      "Postpone",
+      "Wear",
+      "Decorate",
+      "Encourage"
+    ],
+    "a": 0,
+    "e": "“Put off” means to postpone or delay."
+  },
+  {
+    "tag": "Phrasal Verbs",
+    "q": "The phrasal verb “carry out” means:",
+    "o": [
+      "Cancel",
+      "Perform or complete",
+      "Carry something outside",
+      "Refuse an order"
+    ],
+    "a": 1,
+    "e": "“Carry out” means to perform or execute a task."
+  },
+  {
+    "tag": "Verbal Ability",
+    "q": "Choose the sentence with correct punctuation.",
+    "o": [
+      "The coach said “Practice makes progress”.",
+      "The coach said, “Practice makes progress.”",
+      "The coach, said “Practice makes progress.”",
+      "The coach said “Practice, makes progress.”"
+    ],
+    "a": 1,
+    "e": "A comma introduces the direct quotation, and the full stop belongs inside the closing quotation mark in this style."
+  }
+];
+
+let current=0, answers=Array(QUESTIONS.length).fill(null), marked=Array(QUESTIONS.length).fill(false);
+let remaining=60*60, timerId=null, started=false, submitted=false;
+const el=id=>document.getElementById(id);
+function fmt(sec){const m=Math.floor(sec/60),s=sec%60;return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function updateTimer(){el('timer').textContent=fmt(remaining);el('timer').classList.toggle('warning',remaining<=300);}
+function startTest(){if(started)return;started=true;el('startPanel').classList.add('mock-hidden');el('testPanel').classList.remove('mock-hidden');renderGrid();renderQuestion();updateTimer();timerId=setInterval(()=>{remaining--;updateTimer();if(remaining<=0){clearInterval(timerId);submitTest(true)}},1000);}
+function renderGrid(){el('numberGrid').innerHTML=QUESTIONS.map((q,i)=>`<button type="button" class="mock-number ${i===current?'current':''} ${answers[i]!==null?'answered':''} ${marked[i]?'review':''}" data-i="${i}" aria-label="Question ${i+1}">${i+1}</button>`).join('');el('numberGrid').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{current=Number(b.dataset.i);renderGrid();renderQuestion()}));updateProgress();}
+function updateProgress(){const done=answers.filter(a=>a!==null).length;const pct=Math.round(done/QUESTIONS.length*100);el('progressText').textContent=`Answered ${done} of ${QUESTIONS.length}`;el('progressPercent').textContent=pct+'%';el('progressBar').style.width=pct+'%';}
+function renderQuestion(){const q=QUESTIONS[current];const p=q.p?PASSAGES[q.p]:null;let html=`<div class="mock-qtop"><span class="mock-qnum">Question ${current+1} of ${QUESTIONS.length}</span><span class="mock-qtag">${q.tag}</span></div>`;if(p)html+=`<div class="mock-passage"><h3>${p.title}</h3><p>${p.text}</p></div>`;html+=`<h2 class="mock-question">${q.q}</h2><div class="mock-options">${q.o.map((op,i)=>`<label class="mock-option ${answers[current]===i?'selected':''}"><input type="radio" name="currentOption" value="${i}" ${answers[current]===i?'checked':''}><span>${String.fromCharCode(65+i)}. ${op}</span></label>`).join('')}</div>`;el('questionPanel').innerHTML=html;el('questionPanel').querySelectorAll('input[name="currentOption"]').forEach(input=>input.addEventListener('change',()=>{answers[current]=Number(input.value);renderGrid();renderQuestion()}));el('prevBtn').disabled=current===0;el('nextBtn').disabled=current===QUESTIONS.length-1;el('reviewBtn').textContent=marked[current]?'★ Remove Review Mark':'☆ Mark for Review';}
+function submitTest(auto=false){if(submitted)return;const unanswered=answers.filter(a=>a===null).length;if(!auto&&!confirm(`Submit this test now? ${unanswered} question(s) are unanswered.`))return;submitted=true;if(timerId)clearInterval(timerId);let correct=0,wrong=0,blank=0;QUESTIONS.forEach((q,i)=>{if(answers[i]===null)blank++;else if(answers[i]===q.a)correct++;else wrong++;});const score=correct*5-wrong;const max=QUESTIONS.length*5;try{localStorage.setItem('studyzone_cuet_english_mock_2',JSON.stringify({attempted:true,score:score,correct:correct,wrong:wrong,blank:blank,completedAt:new Date().toISOString()}));}catch(storageError){console.warn('Could not save mock completion status.',storageError);}el('testPanel').classList.add('mock-hidden');el('resultPanel').classList.remove('mock-hidden');el('reviewPanel').classList.remove('mock-hidden');el('finalScore').textContent=`${score} / ${max}`;el('resultMessage').textContent=auto?'Time is up. Your test was submitted automatically.':`You completed the test in ${fmt(3600-remaining)}.`;el('resultBreakdown').innerHTML=`<span>✓ Correct: ${correct}</span><span>✗ Incorrect: ${wrong}</span><span>— Unattempted: ${blank}</span><span>Accuracy: ${Math.round(correct/QUESTIONS.length*100)}%</span>`;el('reviewContent').innerHTML=QUESTIONS.map((q,i)=>{const chosen=answers[i];const status=chosen===null?'Not attempted':chosen===q.a?'Correct':'Incorrect';const cls=chosen===null?'blank':chosen===q.a?'right':'wrong';return `<article class="mock-review-item"><h4>Q${i+1}. ${q.q}</h4><p class="${cls}"><strong>${status}.</strong> Your answer: ${chosen===null?'Not attempted':String.fromCharCode(65+chosen)+'. '+q.o[chosen]}</p><p class="right"><strong>Correct answer:</strong> ${String.fromCharCode(65+q.a)}. ${q.o[q.a]}</p><p><strong>Explanation:</strong> ${q.e}</p></article>`}).join('');el('resultPanel').scrollIntoView({behavior:'smooth',block:'start'});}
+function resetTest(){if(timerId)clearInterval(timerId);current=0;answers=Array(QUESTIONS.length).fill(null);marked=Array(QUESTIONS.length).fill(false);remaining=3600;started=false;submitted=false;el('startPanel').classList.remove('mock-hidden');el('testPanel').classList.add('mock-hidden');el('resultPanel').classList.add('mock-hidden');el('reviewPanel').classList.add('mock-hidden');updateTimer();}
+el('startBtn').addEventListener('click',startTest);
+el('prevBtn').addEventListener('click',()=>{if(current>0){current--;renderGrid();renderQuestion()}});
+el('nextBtn').addEventListener('click',()=>{if(current<QUESTIONS.length-1){current++;renderGrid();renderQuestion()}});
+el('clearBtn').addEventListener('click',()=>{answers[current]=null;renderGrid();renderQuestion()});
+el('reviewBtn').addEventListener('click',()=>{marked[current]=!marked[current];renderGrid();renderQuestion()});
+el('submitBtn').addEventListener('click',()=>submitTest(false));
+el('printResultBtn').addEventListener('click',()=>window.print());
+el('retakeBtn').addEventListener('click',resetTest);
+updateTimer();
+
+</script>
+</body>
+</html>

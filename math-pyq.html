@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematics PYQ | StudyZone 2027</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .pyq-page {
+            width: 100%;
+            max-width: 1450px;
+            margin: 0 auto;
+            padding: 55px clamp(18px, 5vw, 70px) 70px;
+            box-sizing: border-box;
+        }
+        .pyq-hero {
+            text-align: center;
+            padding: 55px 20px;
+            border-radius: 22px;
+            background: radial-gradient(circle at 50% 0%, #39206d, #080d20 72%);
+            margin-bottom: 40px;
+        }
+        .pyq-hero .eyebrow {
+            color: #c084fc;
+            letter-spacing: 2px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+        .pyq-hero h1 {
+            font-size: clamp(30px, 4vw, 48px);
+            margin: 16px 0;
+        }
+        .pyq-hero h1 span { color: #b45cff; }
+        .pyq-hero p {
+            color: #cbd5e1;
+            font-size: 16px;
+            line-height: 1.7;
+            max-width: 760px;
+            margin: auto;
+        }
+        .pyq-top-actions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 24px;
+        }
+        .pyq-top-actions a,
+        .pyq-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            border: 1px solid #6940a0;
+            border-radius: 10px;
+            padding: 12px 17px;
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 700;
+            background: linear-gradient(45deg, #6545ff, #b34dff);
+            transition: .25s ease;
+        }
+        .pyq-top-actions a:hover,
+        .pyq-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 22px #914cff55;
+        }
+        .pyq-back {
+            display: inline-block;
+            color: #c084fc;
+            text-decoration: none;
+            margin-bottom: 24px;
+        }
+        .pyq-section-title { margin-bottom: 22px; }
+        .pyq-section-title h2 { font-size: 28px; margin-bottom: 8px; }
+        .pyq-section-title p { color: #b8bfd3; line-height: 1.6; }
+        .pyq-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+        .pyq-year-card {
+            min-width: 0;
+            padding: 25px;
+            border-radius: 18px;
+            border: 1px solid #49316f;
+            background: linear-gradient(145deg, #192447, #11172d);
+            box-sizing: border-box;
+            transition: .25s ease;
+        }
+        .pyq-year-card:hover {
+            transform: translateY(-5px);
+            border-color: #a855f7;
+            box-shadow: 0 12px 28px #7028a733;
+        }
+        .pyq-year-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            margin-bottom: 14px;
+        }
+        .pyq-year-head h3 { font-size: 26px; }
+        .pyq-status {
+            flex-shrink: 0;
+            border-radius: 20px;
+            padding: 6px 11px;
+            background: #302052;
+            color: #d8b4fe;
+            font-size: 11px;
+            font-weight: 700;
+        }
+        .pyq-year-card p {
+            color: #cbd5e1;
+            font-size: 14px;
+            line-height: 1.7;
+            min-height: 48px;
+        }
+        .pyq-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 18px;
+        }
+        .pyq-btn.secondary {
+            background: #0d1530;
+            border-color: #49316f;
+            color: #d8b4fe;
+        }
+        .pyq-btn.disabled {
+            opacity: .55;
+            pointer-events: none;
+            background: #252b40;
+            border-color: #424b63;
+            color: #aab4c8;
+        }
+        .pyq-note {
+            margin-top: 32px;
+            padding: 20px 22px;
+            border-radius: 12px;
+            background: #0d1530;
+            border-left: 4px solid #a855f7;
+            color: #cbd5e1;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+        .pyq-note strong { color: #fff; }
+        .pyq-sources {
+            margin-top: 28px;
+            padding: 22px;
+            background: #111a35;
+            border: 1px solid #49316f;
+            border-radius: 14px;
+        }
+        .pyq-sources h3 { margin-bottom: 12px; }
+        .pyq-sources a { color: #c084fc; text-decoration: none; }
+        .pyq-sources a:hover { text-decoration: underline; }
+        @media (max-width: 760px) {
+            .pyq-grid { grid-template-columns: 1fr; }
+            .pyq-page { padding-top: 30px; }
+        }
+        @media (max-width: 500px) {
+            .pyq-year-head { align-items: flex-start; flex-direction: column; }
+            .pyq-actions { flex-direction: column; }
+            .pyq-btn { width: 100%; box-sizing: border-box; }
+        }
+        @media print {
+            header, .pyq-top-actions, .pyq-back, .pyq-actions, footer { display: none !important; }
+            body { background: white !important; color: black !important; }
+            .pyq-year-card, .pyq-hero { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>StudyZone<span>.</span></h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="class10.html">Class 10</a>
+        <a href="mathematics.html">Mathematics</a>
+    </nav>
+</header>
+
+<main class="pyq-page">
+    <a class="pyq-back" href="mathematics.html">← Back to Mathematics</a>
+
+    <section class="pyq-hero">
+        <div class="eyebrow">CBSE BOARD | CLASS 10 | MATHEMATICS</div>
+        <h1>Previous Year <span>Question Papers</span></h1>
+        <p>Complete Mathematics papers, organised year-wise. Each paper covers the full subject, not just one chapter.</p>
+        <div class="pyq-top-actions">
+            <a href="https://www.cbse.gov.in/CBSENew/question-paper.html" target="_blank" rel="noopener">Official CBSE Question Paper Archive ↗</a>
+            <a href="https://www.cbse.gov.in/CBSENew/marking-scheme.html" target="_blank" rel="noopener">Official CBSE Marking Schemes ↗</a>
+        </div>
+    </section>
+
+    <div class="pyq-section-title">
+        <h2>Year-wise Mathematics PYQ</h2>
+        <p>Choose a year to open the full paper and its available answer resource.</p>
+    </div>
+
+    <section class="pyq-grid">
+        <article class="pyq-year-card">
+            <div class="pyq-year-head"><h3>2026</h3><span class="pyq-status">Available</span></div>
+            <p>Class X Mathematics Standard paper and CBSE marking scheme.</p>
+            <div class="pyq-actions">
+                <a class="pyq-btn" href="https://www.cbse.gov.in/CBSENew/question-paper/2026/X/Mathematics_Standard.zip" target="_blank" rel="noopener">Download Question Paper ↓</a>
+                <a class="pyq-btn secondary" href="https://www.cbse.gov.in/CBSENew/marking-scheme/2026/X/041_MATHEMATICS_STANDARD.zip" target="_blank" rel="noopener">Download Marking Scheme ↓</a>
+            </div>
+        </article>
+
+        <article class="pyq-year-card">
+            <div class="pyq-year-head"><h3>2025</h3><span class="pyq-status">Available</span></div>
+            <p>Class X Mathematics Standard paper and CBSE marking scheme.</p>
+            <div class="pyq-actions">
+                <a class="pyq-btn" href="https://www.cbse.gov.in/CBSENew/question-paper/2025/X/041_Mathematics_Standard.zip" target="_blank" rel="noopener">Download Question Paper ↓</a>
+                <a class="pyq-btn secondary" href="https://www.cbse.gov.in/CBSENew/Marking-Scheme/2025/X/Math.zip" target="_blank" rel="noopener">Download Marking Scheme ↓</a>
+            </div>
+        </article>
+
+        <article class="pyq-year-card">
+            <div class="pyq-year-head"><h3>2024</h3><span class="pyq-status">Available</span></div>
+            <p>Class X Mathematics Standard paper and CBSE marking scheme.</p>
+            <div class="pyq-actions">
+                <a class="pyq-btn" href="https://www.cbse.gov.in/CBSENew/question-paper/2024/X/MATHEMATICS_STANDARD.zip" target="_blank" rel="noopener">Download Question Paper ↓</a>
+                <a class="pyq-btn secondary" href="https://www.cbse.gov.in/CBSENew/Marking-Scheme/2024/X/Mathematics_Standard.zip" target="_blank" rel="noopener">Download Marking Scheme ↓</a>
+            </div>
+        </article>
+
+        <article class="pyq-year-card">
+            <div class="pyq-year-head"><h3>2023</h3><span class="pyq-status">Available</span></div>
+            <p>Class X Mathematics Standard paper and CBSE marking scheme.</p>
+            <div class="pyq-actions">
+                <a class="pyq-btn" href="https://www.cbse.gov.in/CBSENew/question-paper/2023/X/MATHEMATICS_STANDARD.zip" target="_blank" rel="noopener">Download Question Paper ↓</a>
+                <a class="pyq-btn secondary" href="https://www.cbse.gov.in/CBSENew/Marking-Scheme/2023/X/Maths_Standard.zip" target="_blank" rel="noopener">Download Marking Scheme ↓</a>
+            </div>
+        </article>
+
+        <article class="pyq-year-card">
+            <div class="pyq-year-head"><h3>2022</h3><span class="pyq-status">Available</span></div>
+            <p>Class X Mathematics Standard paper and CBSE marking scheme. The 2021–22 session used a two-term exam pattern; check the paper label.</p>
+            <div class="pyq-actions">
+                <a class="pyq-btn" href="https://www.cbse.gov.in/CBSENew/question-paper/2022/X/Math_S.zip" target="_blank" rel="noopener">Download Question Paper ↓</a>
+                <a class="pyq-btn secondary" href="https://www.cbse.gov.in/CBSENew/Marking-Scheme/2022/X/Mathematic_Standard.zip" target="_blank" rel="noopener">Download Marking Scheme ↓</a>
+            </div>
+        </article>
+
+        <article class="pyq-year-card">
+            <div class="pyq-year-head"><h3>2021</h3><span class="pyq-status">No regular paper</span></div>
+            <p>CBSE cancelled the regular Class X board examination in 2021. There is no regular annual Mathematics board paper for this year.</p>
+            <div class="pyq-actions">
+                <span class="pyq-btn disabled">No Question Paper</span>
+                <span class="pyq-btn secondary disabled">No Regular Answer Key</span>
+            </div>
+        </article>
+
+        <article class="pyq-year-card">
+            <div class="pyq-year-head"><h3>2020</h3><span class="pyq-status">Available</span></div>
+            <p>Class X Mathematics Standard question paper. The answer resource is a CBSE model answer by a candidate, not an official marking scheme.</p>
+            <div class="pyq-actions">
+                <a class="pyq-btn" href="https://www.cbse.gov.in/curric~1/qpms2020/qp_10/Mathematics%20Theory%20%28Std%29.zip" target="_blank" rel="noopener">Download Question Paper ↓</a>
+                <a class="pyq-btn secondary" href="https://www.cbse.gov.in/cbsenew/model-answer/2020/Mathematics%20Standard.pdf" target="_blank" rel="noopener">CBSE Candidate Model Answer ↗</a>
+            </div>
+        </article>
+
+        <article class="pyq-year-card">
+            <div class="pyq-year-head"><h3>2019</h3><span class="pyq-status">Archive links</span></div>
+            <p>CBSE candidate model answer is available. Use the official CBSE archive for the original question paper; this page does not label a model answer as a marking scheme.</p>
+            <div class="pyq-actions">
+                <a class="pyq-btn" href="https://www.cbse.gov.in/CBSENew/question-paper.html" target="_blank" rel="noopener">Open Question Paper Archive ↗</a>
+                <a class="pyq-btn secondary" href="https://www.cbse.gov.in/cbsenew/model-answer/2019/041_MATHS.pdf" target="_blank" rel="noopener">CBSE Candidate Model Answer ↗</a>
+            </div>
+        </article>
+
+        <article class="pyq-year-card">
+            <div class="pyq-year-head"><h3>2018</h3><span class="pyq-status">CBSE archive</span></div>
+            <p>Official CBSE Board Examination 2018 Mathematics paper is available in the legacy archive. The legacy exam-materials page also lists the 2018 marking scheme.</p>
+            <div class="pyq-actions">
+                <a class="pyq-btn" href="https://www.cbse.gov.in/curric~1/qpms2018/qp10-2018.html" target="_blank" rel="noopener">Open Question Paper ↗</a>
+                <a class="pyq-btn secondary" href="https://www.cbse.gov.in/newsite_old/examination_hindi.html" target="_blank" rel="noopener">Open Marking Scheme Archive ↗</a>
+            </div>
+        </article>
+
+        <article class="pyq-year-card">
+            <div class="pyq-year-head"><h3>2017</h3><span class="pyq-status">CBSE archive</span></div>
+            <p>Choose All India or Delhi Scheme in the official CBSE archive, then select Mathematics. The candidate model-answer index is provided separately.</p>
+            <div class="pyq-actions">
+                <a class="pyq-btn" href="https://www.cbse.gov.in/curric~1/qpms2017/qp-10-2017.html" target="_blank" rel="noopener">Open Question Paper ↗</a>
+                <a class="pyq-btn secondary" href="https://www.cbse.gov.in/curric~1/model2017/modelanswers2017.html" target="_blank" rel="noopener">CBSE Candidate Model Answers ↗</a>
+            </div>
+        </article>
+    </section>
+
+    <div class="pyq-note">
+        <strong>Important notes</strong><br>
+        1. These are complete Mathematics papers, not chapter-only question lists.<br>
+        2. For 2020 onward, choose <strong>Mathematics Standard</strong> for the Standard-level course. The CBSE ZIP download must be extracted to open its PDF.<br>
+        3. “Candidate Model Answer” means a CBSE-published candidate response; it is not the same as an official marking scheme. The buttons are labelled separately for clarity.<br>
+        4. The 2017–2019 archive pages may ask you to choose a scheme or subject before the file opens. Only official CBSE sources are linked here.
+    </div>
+
+    <div class="pyq-sources">
+        <h3>Official CBSE Sources</h3>
+        <p><a href="https://www.cbse.gov.in/CBSENew/question-paper.html" target="_blank" rel="noopener">Previous Years’ Question Papers ↗</a></p>
+        <p><a href="https://www.cbse.gov.in/CBSENew/marking-scheme.html" target="_blank" rel="noopener">Marking Schemes ↗</a></p>
+        <p><a href="https://www.cbse.gov.in/cbsenew/model-answer.html" target="_blank" rel="noopener">Model Answers by Candidates ↗</a></p>
+    </div>
+</main>
+
+<footer>
+    <p>© 2027 StudyZone. Learn Without Limits.</p>
+</footer>
+
+</body>
+</html>
